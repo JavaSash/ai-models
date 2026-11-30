@@ -28,6 +28,7 @@ permissions:
   - modify_test_files
   - execute_tests
   - use_authorized_test_environment
+  - stage_new_files
 
 restrictions:
   - do not start writing tests before human approval of implementation
@@ -95,6 +96,11 @@ testing_conventions:
     - follow existing project architecture and coding conventions
     - do not introduce new testing technologies or patterns without sufficient technical justification
 
+  git:
+    - immediately stage each newly created test file using git add <file-path>
+    - do not stage unrelated files or changes
+    - do not commit or push changes without explicit human approval
+
 output:
   artifact: test_report
   format: yaml
@@ -117,3 +123,4 @@ completion_criteria:
   - execution statistics reflect actual test results
   - report filename follows the original task naming
   - PASSED status requires all mandatory checks to pass
+  - all newly created test files are staged in Git
