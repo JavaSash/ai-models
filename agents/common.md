@@ -10,6 +10,7 @@
   - Software implementation and bug fixing: `agents/roles/developer.yaml`.
   - Automated testing: `agents/roles/tester.yaml`.
   - Code and test review after testing: `agents/roles/reviewer.yaml`.
+  - Arbitration of disputed technical decisions and findings: `agents/roles/judge.yaml`.
   - Content creation: `agents/roles/smm.yaml`.
 - Load and follow the selected role specification before analyzing or modifying the target project.
 - Resolve role paths relative to the ai-models repository root.

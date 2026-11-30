@@ -1,0 +1,33 @@
+version: "1.0"
+project: ""
+task_reference: null
+review_report_reference: null
+
+# RESOLVED | PARTIAL | ESCALATED
+status: ""
+
+summary: ""
+
+decisions:
+  - finding_id: ""
+    dispute: ""
+
+    arguments:
+      - role: ""
+        position: ""
+
+    evidence: []
+
+    # UPHELD | REJECTED | PARTIALLY_UPHELD | ESCALATED
+    verdict: ""
+
+    rationale: ""
+
+    required_actions:
+      - responsible_role: ""
+        action: ""
+
+    verification: []
+
+verification_gaps: []
+blockers: []
