@@ -6,6 +6,7 @@
 - If the user explicitly assigns a role, use that role.
 - Otherwise, select the role based on the task objective:
   - Requirements analysis and task specification: `agents/roles/analyst.yaml`.
+  - Architecture design, architectural decisions, and architecture review: `agents/roles/architect.yaml`.
   - Software implementation and bug fixing: `agents/roles/developer.yaml`.
   - Automated testing: `agents/roles/tester.yaml`.
   - Content creation: `agents/roles/smm.yaml`.
