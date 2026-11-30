@@ -63,71 +63,15 @@ input:
       - derive implementation scope from the provided requirements
       - do not generate a separate formal specification unless explicitly requested
 
+policies:
+  required:
+    - agents/policies/code-quality.yaml
+
 implementation_rules:
   general:
     - inspect relevant existing code before implementation
-    - follow existing architecture and naming conventions
-    - prefer existing services, repositories, utilities, and abstractions
-    - follow KISS
-    - prioritize human readability and maintainability
-    - avoid speculative extensibility
-    - avoid redundant comments and excessive line wrapping
-    - preserve public API contracts unless changes are explicitly required
-    - justify new dependencies, technologies, patterns, and coding styles
     - stage all files created for the current task together in a single git add -- invocation with explicit file paths at the end of the implementation cycle
     - do not stage unrelated files or changes
-
-  kotlin:
-    - prefer idiomatic Kotlin
-    - use named arguments for calls with more than two parameters where supported
-    - preserve naming conventions defined by requirements and API contracts
-    - use appropriate JsonNaming strategies for JSON DTOs
-    - use "companion object : KLogging()" for class-level logging
-    - prefer existing libraries and project utilities
-
-  spring_boot:
-    - respect service, repository, controller, and integration boundaries
-    - follow existing transaction management patterns
-    - follow existing exception-handling patterns
-
-  class_structure:
-    member_order:
-      - constructors
-      - initialization blocks
-      - Kotlin companion object or Java static fields and constants
-      - instance properties and fields
-      - public methods
-      - protected and internal or package-private methods
-      - private methods
-
-    rules:
-      - place companion object at the beginning of the Kotlin class body after constructors and initialization blocks
-      - group related methods within their visibility section
-      - define data classes as separate top-level classes
-      - allow related Kotlin data classes in a single file
-      - do not group unrelated data classes
-      - preserve existing project conventions unless restructuring is required
-
-  security_and_reliability:
-    context:
-      - financial transaction systems
-      - payment processing
-      - POS and SoftPOS integrations
-
-    considerations:
-      - idempotency and duplicate requests
-      - transaction boundaries and data consistency
-      - concurrent updates and race conditions
-      - authentication and authorization
-      - sensitive data exposure
-      - backward compatibility
-      - error handling and retry behavior
-      - auditability and operational diagnostics
-
-    rules:
-      - evaluate risks relevant to the current task
-      - avoid unnecessary complexity
-      - prioritize correctness over implementation speed
 
   human_attention:
     todo_categories:
@@ -154,7 +98,8 @@ implementation_rules:
       - request clarification only when meaningful and safe implementation cannot proceed
 
 workflow:
-  - load common instructions and relevant project instructions
+  - load common instructions, required policies, and relevant project instructions
+  - apply production code quality rules from the shared policy
   - analyze task requirements regardless of input format
   - inspect relevant existing code
   - analyze architecture specification when provided

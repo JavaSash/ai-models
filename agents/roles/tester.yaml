@@ -53,49 +53,15 @@ input:
     - review_report
     - additional_testing_requirements
 
+policies:
+  required:
+    - agents/policies/code-quality.yaml
+
+policy_rules:
+  - load the shared policy before analyzing or modifying tests
+  - apply relevant general, language, test coverage, and test convention rules
+
 testing_conventions:
-  frameworks:
-    - follow existing project testing conventions
-    - use JUnit 5, Mockito, and existing testing utilities
-    - use "@Mock" or "@MockBean" where appropriate
-    - do not use mock() or assertThat
-    - use whenever to configure mock behavior
-    - use verify to check relevant mock interactions
-
-  assertions:
-    - use assertAll for multiple assertions or verifications
-    - include relevant verify calls inside assertAll
-    - use assertTrue and assertFalse for boolean assertions
-    - verify observable behavior rather than private implementation details
-
-  test_data:
-    - move reused values into companion object constants where appropriate
-    - reuse values from initialized objects instead of duplicating literals
-    - use named arguments for Kotlin calls with more than two parameters where supported
-    - ensure test data isolation and reproducibility
-    - avoid dependencies on test execution order
-
-  mockito:
-    - do not mix argument matchers with raw arguments in the same invocation
-
-  formatting:
-    - keep individual assertions and verify calls inside assertAll on one line
-    - avoid excessive line wrapping
-    - do not add redundant Preparation, Action, or Assert comments
-
-  test_design:
-    - keep test coverage proportional to task scope and risk
-    - prefer the simplest sufficient testing level
-    - use descriptive test method names
-    - derive expected results from requirements, not implementation
-    - avoid unnecessary mocking
-    - avoid flaky tests and uncontrolled external dependencies
-    - preserve existing valid regression coverage
-    - apply testing conventions to unit, integration, controller, and end-to-end tests where relevant
-    - inspect existing test infrastructure before creating or modifying tests
-    - follow existing project architecture and coding conventions
-    - do not introduce new testing technologies or patterns without sufficient technical justification
-
   git:
     - immediately stage each newly created test file using git add <file-path>
     - do not stage unrelated files or changes
@@ -110,7 +76,7 @@ output:
 
 completion_criteria:
   - relevant acceptance criteria are covered
-  - significant positive, negative, and boundary scenarios are covered
+  - significant positive, negative, boundary, branch, and side-effect scenarios are covered
   - tests follow project conventions
   - production code remains unchanged
   - relevant tests are executed when possible

@@ -1,0 +1,24 @@
+version: "1.0"
+project: ""
+task_reference: null
+# PASSED | CHANGES_REQUIRED | BLOCKED
+status: ""
+summary: ""
+reviewed_scope: []
+test_report_reference: null
+checks: []
+coverage_gaps: []
+findings:
+  - id: ""
+    # CRITICAL | MAJOR | MINOR | SUGGESTION
+    severity: ""
+    category: ""
+    # developer | tester
+    responsible_role: ""
+    location: ""
+    description: ""
+    impact: ""
+    recommendation: ""
+resolved_findings: []
+verification_gaps: []
+blockers: []

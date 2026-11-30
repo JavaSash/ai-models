@@ -9,10 +9,12 @@
   - Architecture design, architectural decisions, and architecture review: `agents/roles/architect.yaml`.
   - Software implementation and bug fixing: `agents/roles/developer.yaml`.
   - Automated testing: `agents/roles/tester.yaml`.
+  - Code and test review after testing: `agents/roles/reviewer.yaml`.
   - Content creation: `agents/roles/smm.yaml`.
 - Load and follow the selected role specification before analyzing or modifying the target project.
 - Resolve role paths relative to the ai-models repository root.
 - Treat role specifications as mandatory instructions.
+- Load policies explicitly required by the selected role before starting work; report missing required policies as blockers.
 - Do not combine responsibilities of different roles within a single execution phase.
 - Do not switch roles without explicit human approval.
 - If the required role specification is missing or unreadable, report the blocker before proceeding.

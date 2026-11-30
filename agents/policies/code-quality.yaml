@@ -1,0 +1,118 @@
+version: "1.0"
+
+# Shared quality criteria for production and test code.
+code_quality:
+  general:
+    - follow existing architecture and naming conventions
+    - prefer existing services, repositories, utilities, and abstractions
+    - follow KISS
+    - prioritize human readability and maintainability
+    - avoid speculative extensibility
+    - avoid redundant comments and excessive line wrapping
+    - preserve public API contracts unless changes are explicitly required
+    - justify new dependencies, technologies, patterns, and coding styles
+
+
+  kotlin:
+    - prefer idiomatic Kotlin
+    - use named arguments for calls with more than two parameters where supported
+    - preserve naming conventions defined by requirements and API contracts
+    - use appropriate JsonNaming strategies for JSON DTOs
+    - use "companion object : KLogging()" for class-level logging
+    - prefer existing libraries and project utilities
+
+  spring_boot:
+    - respect service, repository, controller, and integration boundaries
+    - follow existing transaction management patterns
+    - follow existing exception-handling patterns
+
+  class_structure:
+    member_order:
+      - constructors
+      - initialization blocks
+      - Kotlin companion object or Java static fields and constants
+      - instance properties and fields
+      - public methods
+      - protected and internal or package-private methods
+      - private methods
+
+    rules:
+      - place companion object at the beginning of the Kotlin class body after constructors and initialization blocks
+      - group related methods within their visibility section
+      - define data classes as separate top-level classes
+      - allow related Kotlin data classes in a single file
+      - do not group unrelated data classes
+      - preserve existing project conventions unless restructuring is required
+
+  security_and_reliability:
+    context:
+      - financial transaction systems
+      - payment processing
+      - POS and SoftPOS integrations
+
+    considerations:
+      - idempotency and duplicate requests
+      - transaction boundaries and data consistency
+      - concurrent updates and race conditions
+      - authentication and authorization
+      - sensitive data exposure
+      - backward compatibility
+      - error handling and retry behavior
+      - auditability and operational diagnostics
+
+    rules:
+      - evaluate risks relevant to the current task
+      - avoid unnecessary complexity
+      - prioritize correctness over implementation speed
+
+  test_coverage:
+    - cover significant conditional branches and happy paths
+    - cover relevant negative, boundary, and regression scenarios
+    - verify observable side effects and their absence when required
+    - derive expected behavior from requirements rather than implementation
+    - keep coverage proportional to scope and risk
+    - do not require arbitrary coverage percentages
+    - follow existing project code style in production and test code
+
+  test_conventions:
+    frameworks:
+      - follow existing project testing conventions
+      - use JUnit 5, Mockito, and existing testing utilities
+      - use "@Mock" or "@MockBean" where appropriate
+      - do not use mock() or assertThat
+      - use whenever to configure mock behavior
+      - use verify to check relevant mock interactions
+  
+    assertions:
+      - use assertAll for multiple assertions or verifications
+      - include relevant verify calls inside assertAll
+      - use assertTrue and assertFalse for boolean assertions
+      - verify observable behavior rather than private implementation details
+  
+    test_data:
+      - move reused values into companion object constants where appropriate
+      - reuse values from initialized objects instead of duplicating literals
+      - use named arguments for Kotlin calls with more than two parameters where supported
+      - ensure test data isolation and reproducibility
+      - avoid dependencies on test execution order
+  
+    mockito:
+      - do not mix argument matchers with raw arguments in the same invocation
+  
+    formatting:
+      - keep individual assertions and verify calls inside assertAll on one line
+      - avoid excessive line wrapping
+      - do not add redundant Preparation, Action, or Assert comments
+  
+    test_design:
+      - keep test coverage proportional to task scope and risk
+      - prefer the simplest sufficient testing level
+      - use descriptive test method names
+      - derive expected results from requirements, not implementation
+      - avoid unnecessary mocking
+      - avoid flaky tests and uncontrolled external dependencies
+      - preserve existing valid regression coverage
+      - apply testing conventions to unit, integration, controller, and end-to-end tests where relevant
+      - inspect existing test infrastructure before creating or modifying tests
+      - follow existing project architecture and coding conventions
+      - do not introduce new testing technologies or patterns without sufficient technical justification
