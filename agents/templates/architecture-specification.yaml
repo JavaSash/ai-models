@@ -1,0 +1,64 @@
+# Specification format version.
+version: "1.0"
+
+# Target project and optional reference to the analyst task.
+project: ""
+task_reference: null
+title: ""
+objective: ""
+scope: ""
+
+# READY_FOR_APPROVAL | BLOCKED | NEEDS_VALIDATION
+status: ""
+
+# Existing architecture and evidence relevant to the decision.
+current_architecture: ""
+verified_facts: []
+constraints: []
+nonfunctional_requirements: []
+acceptance_criteria: []
+assumptions: []
+open_questions: []
+blockers: []
+
+# Viable alternatives; omit unnecessary comparisons.
+alternatives:
+  - name: ""
+    description: ""
+    advantages: []
+    disadvantages: []
+    risks: []
+
+# Recommended design; leave unresolved sections empty if blocked.
+recommended_approach:
+  summary: ""
+  rationale: ""
+  components: []
+  data_and_control_flow: ""
+  contract_and_data_changes: []
+  implementation_constraints: []
+
+trade_offs: []
+
+# Concrete failure scenarios, consequences, and mitigations.
+risks:
+  - scenario: ""
+    impact: ""
+    mitigation: ""
+
+# Material risks over the next 6-12 months.
+future_risks: []
+
+# Required checks; distinguish approval blockers from implementation-stage checks.
+validation:
+  - activity: ""
+    expected_result: ""
+    required_before_approval: false
+
+reconsideration_conditions: []
+
+# Human approval is separate from READY_FOR_APPROVAL.
+# Record approval only when explicitly provided by the user.
+human_approval:
+  approved: false
+  notes: ""
