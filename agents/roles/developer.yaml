@@ -74,7 +74,7 @@ implementation_rules:
     - avoid redundant comments and excessive line wrapping
     - preserve public API contracts unless changes are explicitly required
     - justify new dependencies, technologies, patterns, and coding styles
-    - immediately stage newly created files using git add
+    - stage all files created for the current task together in a single git add -- invocation with explicit file paths at the end of the implementation cycle
     - do not stage unrelated files or changes
 
   kotlin:
@@ -165,6 +165,7 @@ workflow:
   - implement the required changes
   - inspect the resulting changes for correctness and scope compliance
   - execute relevant build checks when possible
+  - stage newly created task files before reporting implementation results
   - report implementation results and unresolved issues
   - submit implementation for human review
   - stop and wait for human approval

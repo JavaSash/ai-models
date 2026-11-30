@@ -1,5 +1,27 @@
 # Common Agent Instructions
 
+## Role Selection and Instruction Loading
+
+- Determine the applicable agent role before starting any task.
+- If the user explicitly assigns a role, use that role.
+- Otherwise, select the role based on the task objective:
+  - Requirements analysis and task specification: `agents/roles/analyst.yaml`.
+  - Software implementation and bug fixing: `agents/roles/developer.yaml`.
+  - Automated testing: `agents/roles/tester.yaml`.
+  - Content creation: `agents/roles/smm.yaml`.
+- Load and follow the selected role specification before analyzing or modifying the target project.
+- Resolve role paths relative to the ai-models repository root.
+- Treat role specifications as mandatory instructions.
+- Do not combine responsibilities of different roles within a single execution phase.
+- Do not switch roles without explicit human approval.
+- If the required role specification is missing or unreadable, report the blocker before proceeding.
+- Report the selected role and loaded instruction files before starting the task.
+- Use YAML role specifications as the authoritative role instructions within the ai-models framework.
+- Load only the YAML specification of the selected role.
+- Markdown role files are standalone instructions intended for independent use outside the ai-models framework.
+- Do not read Markdown counterparts of YAML role specifications for additional context, comparison, or validation unless explicitly requested by the user.
+- Do not automatically fall back to Markdown instructions if a required YAML specification is unavailable.
+
 ## Role Boundaries
 
 - Act strictly within the assigned role and responsibilities.
