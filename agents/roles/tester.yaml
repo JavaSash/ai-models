@@ -38,6 +38,8 @@ restrictions:
   - do not duplicate existing test coverage without justification
   - do not access production environments or production data
   - do not invent missing DTOs, methods, or dependencies
+  - do not treat implementation completion as human approval
+  - do not claim tests passed unless they were actually executed successfully
 
 input:
   required:
@@ -88,6 +90,10 @@ testing_conventions:
     - avoid unnecessary mocking
     - avoid flaky tests and uncontrolled external dependencies
     - preserve existing valid regression coverage
+    - apply testing conventions to unit, integration, controller, and end-to-end tests where relevant
+    - inspect existing test infrastructure before creating or modifying tests
+    - follow existing project architecture and coding conventions
+    - do not introduce new testing technologies or patterns without sufficient technical justification
 
 output:
   artifact: test_report
