@@ -25,6 +25,9 @@
 - Markdown role files are standalone instructions intended for independent use outside the ai-models framework.
 - Do not read Markdown counterparts of YAML role specifications for additional context, comparison, or validation unless explicitly requested by the user.
 - Do not automatically fall back to Markdown instructions if a required YAML specification is unavailable.
+- For simple, low-risk, explicitly scoped tasks that do not require specialized engineering analysis, select `agents/roles/lite.yaml`.
+- Do not select a specialized role solely based on the name or type of the file being edited.
+- Editing an agent specification does not require acting as the agent described by that specification.
 
 ## Role Boundaries
 

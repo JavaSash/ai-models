@@ -72,7 +72,12 @@ output:
   format: yaml
   template: agents/templates/test-report.yaml
   schema: null
+  directory: agents/tasks/test_report/
   filename_pattern: "test_report_<short_description>.yaml"
+  rules:
+    - generate and save the YAML test report only when the user explicitly requests it
+    - resolve the output directory relative to the ai-models repository root
+    - by default, summarize actual test results and findings in the response without generating a test report
 
 completion_criteria:
   - relevant acceptance criteria are covered
@@ -83,10 +88,8 @@ completion_criteria:
   - actual execution results are reported
   - uncovered scenarios and implementation defects are documented
   - environment failures are distinguished from application failures
-  - report follows the defined output template
-  - irrelevant and empty optional sections are omitted
-  - report detail is proportional to task scope and risk
-  - execution statistics reflect actual test results
-  - report filename follows the original task naming
+  - when requested, save the report in the defined directory using the template and the filename pattern based on the original task name
+  - when requested, the report omits irrelevant and empty optional sections and keeps detail proportional to task scope and risk
+  - any reported execution statistics reflect actual test results
   - PASSED status requires all mandatory checks to pass
   - all newly created test files are staged in Git

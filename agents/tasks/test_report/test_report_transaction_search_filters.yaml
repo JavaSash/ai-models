@@ -1,0 +1,50 @@
+version: "1.0"
+project: "JavaSash/wimmly"
+task_reference: "agents/tasks/implemented/task_transaction_search_filters.yaml"
+status: "PASSED"
+summary: "Критерии приёмки проверены тестами PostgreSQL, логики диалога и шаблонов. README проверен по содержанию. Два пропущенных теста UserServiceTest находятся вне сценария поиска."
+modified_files:
+  - "budget/src/test/kotlin/ru/wimme/logic/service/TransactionServiceTest.kt"
+  - "tg-bot/src/test/kotlin/ru/telegram/bot/adapter/repository/SearchContextRepositoryTest.kt"
+  - "tg-bot/src/test/kotlin/ru/telegram/bot/adapter/service/MessageWriterTest.kt"
+  - "tg-bot/src/test/kotlin/ru/telegram/bot/adapter/strategy/message/transaction/AskTransactionTypeMessageTest.kt"
+  - "tg-bot/src/test/kotlin/ru/telegram/bot/adapter/strategy/stepper/transaction/SearchTransactionsStepTest.kt"
+  - "tg-bot/src/test/kotlin/ru/telegram/bot/adapter/strategy/stepper/transaction/SelectCategoryStepTest.kt"
+execution:
+  commands:
+    - '.\gradlew.bat :budget:test :tg-bot:test -x :tg-bot:generateJooq --offline'
+  total: 410
+  passed: 408
+  failed: 0
+  skipped: 2
+acceptance_criteria:
+  - criterion: "Четыре сочетания фильтров, независимый сброс и прежняя выдача по категории."
+    status: "PASSED"
+    tests:
+      - "TransactionServiceTest.search - should apply optional filters before limiting results in display order"
+      - "SearchContextRepositoryTest.search actions should keep filters independent and find only on request"
+      - "SearchContextRepositoryTest.should clear dialog state"
+  - criterion: "Границы периода по UTC, одинаковые даты, повторный ввод неверной даты и обратного диапазона."
+    status: "PASSED"
+    tests:
+      - "TransactionServiceTest.search - should apply optional filters before limiting results in display order"
+      - "SearchContextRepositoryTest.period entry should retry invalid dates and accept the same day without changing category"
+  - criterion: "Изоляция по пользователю и типу, сортировка и лимит после фильтрации."
+    status: "PASSED"
+    tests:
+      - "TransactionServiceTest.search - should apply optional filters before limiting results in display order"
+      - "TransactionServiceTest.findTransactionsWithFilters - should work for different users independently"
+  - criterion: "Обратная совместимость запроса без периода и отдельный поиск по номеру."
+    status: "PASSED"
+    tests:
+      - "TransactionServiceTest.search - should apply optional filters before limiting results in display order"
+      - "TransactionServiceTest.findTransactionsWithFilters - should ignore other filters when displayId is provided"
+      - "ShowTransactionsRepositoryTest.getData should return transaction for DELETE_TRANSACTION flow"
+  - criterion: "Меню с текущими значениями, русские подписи, пустая выдача и справка."
+    status: "PASSED"
+    tests:
+      - "MessageWriterTest.search menu should render defaults and allow resetting populated filters"
+      - "MessageWriterTest.search templates should prompt for the current date and show an empty result"
+      - "AskTransactionTypeMessageTest.inlineButtons should return income and expense buttons on same row"
+coverage_gaps:
+  - "Сквозной прогон через действующий Telegram API не выполнялся. Проверены компоненты диалога, реальные шаблоны и запросы к PostgreSQL."
