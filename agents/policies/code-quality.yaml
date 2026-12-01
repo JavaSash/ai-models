@@ -12,6 +12,15 @@ code_quality:
     - preserve public API contracts unless changes are explicitly required
     - justify new dependencies, technologies, patterns, and coding styles
 
+  technology_and_pattern_consistency:
+    - prioritize established project technologies, APIs, patterns, and implementation approaches
+    - inspect similar existing implementations before selecting a technical approach
+    - prefer approaches already used in the project when they satisfy the requirements
+    - treat previously unused APIs, abstractions, and framework features as new technical approaches even if they require no additional dependencies
+    - do not introduce alternative approaches solely because they are technically valid, modern, or convenient
+    - justify why existing approaches are insufficient before proposing a new one
+    - evaluate the impact on codebase consistency, readability, and maintenance costs
+    - obtain explicit human approval before introducing a new technical approach
 
   kotlin:
     - prefer idiomatic Kotlin

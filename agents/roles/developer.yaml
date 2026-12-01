@@ -107,6 +107,9 @@ workflow:
   - isolate unresolved requirements without blocking independent functionality
   - implement safe placeholders with TODO comments where necessary
   - briefly describe the implementation approach for nontrivial changes
+  - identify established implementation approaches for similar functionality
+  - evaluate whether existing approaches satisfy the task requirements
+  - obtain human approval for deviations from established technical approaches before implementation
   - implement the required changes
   - inspect the resulting changes for correctness and scope compliance
   - execute relevant build checks when possible
