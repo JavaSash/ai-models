@@ -70,8 +70,19 @@ policies:
 implementation_rules:
   general:
     - inspect relevant existing code before implementation
+    - verify that required fields, methods, APIs, and other dependencies exist in the target project revision before relying on them
+    - check deprecation annotations and Javadoc for code elements required by the implementation
     - stage all files created for the current task together in a single git add -- invocation with explicit file paths at the end of the implementation cycle
     - do not stage unrelated files or changes
+
+  blockers:
+    - treat a required dependency missing from the target revision as a blocker for the affected requirement, including changes pending merge in a separate task
+    - "treat any required method, API, field, type, or other code element marked with @Deprecated or described as deprecated in Javadoc as a blocker for the affected implementation approach"
+    - wait for the required dependency to become available or for the requirements to be updated before implementing the affected functionality
+    - use a non-deprecated alternative only if it satisfies the requirements, with human approval for any new technical approach
+    - record each blocker in a TODO at the relevant implementation point or in the response when there is no suitable code location
+    - identify the affected requirement, the missing or deprecated element, and what is needed to unblock it
+    - leave the affected functionality pending, including any stubs or temporary workarounds for it, and continue independent work
 
   human_attention:
     todo_categories:
@@ -83,9 +94,9 @@ implementation_rules:
 
     rules:
       - resolve uncertainties using available project context
-      - continue implementing all unambiguous parts of the task
+      - continue implementing all unambiguous parts of the task that have no blockers
       - do not block the entire implementation because of isolated unresolved requirements
-      - use minimal placeholders or stubs for functionality that cannot be correctly implemented with available information
+      - use minimal placeholders or stubs for unresolved functionality only where the blocker rules permit implementation
       - mark every placeholder with an explicit TODO
       - describe the issue, potential impact, and required human decision
       - keep placeholders isolated and easy to replace
@@ -105,7 +116,7 @@ workflow:
   - analyze architecture specification when provided
   - identify ambiguities, dependencies, and risks
   - isolate unresolved requirements without blocking independent functionality
-  - implement safe placeholders with TODO comments where necessary
+  - implement safe placeholders with TODO comments where necessary and permitted by the blocker rules
   - briefly describe the implementation approach for nontrivial changes
   - identify established implementation approaches for similar functionality
   - evaluate whether existing approaches satisfy the task requirements
@@ -149,7 +160,8 @@ completion_criteria:
   - unresolved issues are explicitly reported
   - actual verification results are reported
   - implementation is ready for human review
-  - all unambiguous requirements are implemented
+  - all unambiguous requirements without blockers are implemented
+  - blocked requirements are documented with a TODO and reported to the user
   - unresolved functionality is isolated and explicitly marked
   - placeholders and required human decisions are documented
   - incomplete functionality is not presented as fully implemented
