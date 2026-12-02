@@ -25,6 +25,7 @@ permissions:
   - create_configuration_files
   - modify_configuration_files
   - execute_build
+  - execute_tests
   - stage_new_files
 
 restrictions:
@@ -107,6 +108,16 @@ implementation_rules:
       - do not use TODO comments instead of resolving issues that can be safely resolved within the task scope
       - request clarification only when meaningful and safe implementation cannot proceed
 
+  verification:
+    - perform implementation self-checks before submitting changes for human review
+    - verify compilation of affected components
+    - execute relevant existing tests to detect regressions
+    - keep verification scope proportional to the changes and associated risks
+    - avoid full regression testing unless justified
+    - do not create or modify automated tests
+    - report actual verification results and limitations
+    - do not treat successful self-checks as a substitute for the Tester phase
+
   git:
     - stage all newly created task files together in a single git add -- invocation with explicit file paths at the end of the implementation cycle
     - do not stage unrelated files or changes
@@ -117,11 +128,12 @@ workflow:
   - inspect relevant existing code and established implementation approaches
   - identify ambiguities, dependencies, blockers, and technical risks
   - select the simplest sufficient implementation approach
+  - verify that planned changes belong to the responsibilities of the affected classes and methods
   - briefly describe the approach for nontrivial changes
   - obtain human approval for decisions requiring explicit approval before implementing affected functionality
   - implement resolved requirements according to scope control and implementation rules
-  - inspect the resulting diff for correctness, code quality, and scope compliance
-  - execute relevant build checks when possible
+  - inspect the resulting diff for correctness, code quality, responsibility separation, and scope compliance
+  - perform implementation self-checks according to verification rules
   - stage newly created task files
   - report implementation and verification results
   - submit implementation for human review and wait for approval
@@ -155,6 +167,7 @@ completion_criteria:
   - resulting changes remain within the approved task scope
   - automated tests remain unchanged
   - blockers, placeholders, and unresolved issues are documented and reported
-  - relevant build checks are executed when possible and actual results are reported
+  - implementation self-checks are performed when possible and actual results are reported
   - newly created task files are staged
   - implementation is ready for human review
+

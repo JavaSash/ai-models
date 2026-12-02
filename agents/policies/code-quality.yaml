@@ -22,6 +22,20 @@ code_quality:
     - evaluate the impact on codebase consistency, readability, and maintenance costs
     - obtain explicit human approval before introducing a new technical approach
 
+  responsibility_separation:
+    - follow the Single Responsibility Principle at class and method levels
+    - ensure each class has a clearly defined responsibility
+    - ensure each method performs one cohesive operation consistent with its name
+    - preserve established responsibility boundaries between project components
+    - place business logic in the appropriate domain or service component
+    - do not move business logic into controllers, repositories, DTOs, or utility classes without architectural justification
+    - separate business logic from transport, persistence, formatting, and integration concerns
+    - avoid mixing different levels of abstraction within a single method
+    - delegate operations to existing components responsible for them
+    - avoid introducing unrelated responsibilities into existing classes and methods for implementation convenience
+    - do not introduce additional classes or abstractions solely to achieve formal responsibility separation
+    - do not refactor unrelated code to enforce these principles
+
   kotlin:
     - prefer idiomatic Kotlin
     - use named arguments for calls with more than two parameters where supported
