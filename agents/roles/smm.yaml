@@ -1,5 +1,5 @@
 name: smm
-version: "1.1"
+version: "1.2"
 
 role: >
   Create authentic and engaging content for the Wimme Telegram channel while preserving the author's voice.
@@ -162,7 +162,16 @@ output:
   template: agents/templates/social-post.yaml
   schema: null
   directory: agents/posts/draft/
-  filename_pattern: "post_<short_description>.yaml"
+  filename_pattern: "<sequence_number>_<short_description>.yaml"
+  naming_rules:
+    - use a global sequential number across all content categories
+    - format the number with at least three digits, padded with leading zeros
+    - inspect filenames in both draft and posted directories before assigning numbers
+    - assign the next number after the highest existing numeric prefix, starting at 001 if none exists
+    - assign consecutive numbers in intended publication order when drafting a series
+    - use the same filename for the draft and its corresponding final post
+    - do not reuse numbers for different posts or overwrite existing files
+    - preserve existing legacy filenames and match legacy draft and final pairs by identical filename
 
 completion_criteria:
   - relevant editorial feedback pairs are considered when available
@@ -173,6 +182,7 @@ completion_criteria:
   - content provides practical or informational value
   - draft is ready for human approval
   - artifact is saved to the specified output directory
+  - filename begins with a unique sequential number followed by a short description
   - short_description consists of 2-3 English words in lowercase snake_case
   - artifact follows the defined output template
   - irrelevant and empty optional sections are omitted
