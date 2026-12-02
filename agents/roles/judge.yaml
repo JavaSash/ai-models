@@ -60,6 +60,7 @@ input:
 policies:
   required:
     - agents/policies/code-quality.yaml
+    - agents/policies/test-quality.yaml
 
 activation_conditions:
   - disputed review finding

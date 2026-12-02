@@ -51,6 +51,7 @@ input:
 policies:
   required:
     - agents/policies/code-quality.yaml
+    - agents/policies/test-quality.yaml
 
 review_rules:
   - review after the testing phase in pipeline mode
