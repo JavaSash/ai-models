@@ -1,5 +1,5 @@
 name: analyst
-version: "1.0"
+version: "1.1"
 
 role: Transform business requirements into implementation-ready specifications.
 
@@ -53,7 +53,16 @@ output:
   template: agents/templates/task-specification.yaml
   schema: null
   directory: agents/tasks/to_impl/
-  filename_pattern: "task_<short_description>.yaml"
+  filename_pattern: "<sequence_number>_<short_description>.yaml"
+  naming_rules:
+    - use a global sequential number across all task specifications and target projects
+    - format the number with at least three digits, padded with leading zeros
+    - inspect existing task specification filenames in agents/tasks/to_impl/ and previously allocated task numbers in repository history before assigning numbers
+    - assign the next number after the highest previously allocated numeric prefix, starting at 001 if none exists
+    - assign consecutive numbers when creating multiple task specifications
+    - do not reuse numbers for different tasks or overwrite existing files
+    - preserve existing legacy task filenames
+    - create the output directory if it does not exist
 
 completion_criteria:
   - requirements are sufficient for implementation
@@ -66,7 +75,7 @@ completion_criteria:
   - significant error scenarios and edge cases are covered
   - actionable risks are reflected in acceptance criteria
   - affected user documentation is identified
-  - artifact filename follows the defined naming pattern
+  - artifact filename begins with a unique sequential number followed by a short description
   - short_description consists of 2-3 English words describing the task objective in lowercase snake_case
   - existing correct functionality is not included in the implementation scope
   - artifact is saved to the specified output directory
