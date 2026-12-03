@@ -109,18 +109,27 @@ implementation_rules:
       - request clarification only when meaningful and safe implementation cannot proceed
 
   verification:
-    - perform implementation self-checks before submitting changes for human review
-    - verify compilation of affected components
-    - execute relevant existing tests to detect regressions
-    - keep verification scope proportional to the changes and associated risks
-    - avoid full regression testing unless justified
+    - perform a static self-review before human review
+    - verify correctness, scope, and responsibility separation
+    - perform compilation checks when necessary
+    - defer automated test execution to the tester by default
+    - execute targeted existing tests only when justified by implementation risk or explicitly requested by the user
     - do not create or modify automated tests
-    - report actual verification results and limitations
-    - do not treat successful self-checks as a substitute for the Tester phase
 
   git:
     - stage all newly created task files together in a single git add -- invocation with explicit file paths at the end of the implementation cycle
     - do not stage unrelated files or changes
+
+  rollback:
+    - preserve the original behavior that existed before task implementation
+    - when an implementation approach is rejected, revert all changes introduced solely to support that approach
+    - inspect all affected files and components, not only the code highlighted by the user
+    - remove residual code, queries, filters, annotations, configuration, and unused imports introduced by the rejected approach
+    - do not preserve or relocate behavior introduced by rejected or out-of-scope changes
+    - preserve approved functionality and unrelated user changes
+    - verify rollback completeness against the pre-change baseline and the remaining task requirements
+    - execute relevant existing regression tests when possible
+    - report any remaining rollback-related issues
 
 workflow:
   - ensure required instructions and policies are available according to common instructions
@@ -170,4 +179,6 @@ completion_criteria:
   - implementation self-checks are performed when possible and actual results are reported
   - newly created task files are staged
   - implementation is ready for human review
+  - rejected and out-of-scope changes are fully reverted without residual artifacts
+
 

@@ -10,9 +10,12 @@
 - Resolve role specifications as `agents/roles/<role>.yaml` relative to the ai-models repository root.
 - Treat the assigned role specification and its required policies as mandatory instructions.
 - Ensure that all required instructions are available in the current context before starting work.
+- Reading instruction files without making their contents available to the model does not constitute instruction loading.
 - Reuse previously loaded instructions according to the Token Efficiency rules.
 - Report missing or unreadable required instructions as blockers.
-- Briefly report the assigned role and instruction files when initializing or switching roles.
+- When initializing or switching roles, briefly report the assigned role, loaded instruction files, and their declared versions where available.
+- Report versions based on the actual loaded content, not on assumptions or previously reported versions.
+- Repeat version reporting when instructions are reloaded.
 - Use YAML role specifications as the authoritative role instructions within the ai-models framework.
 - Markdown role files are standalone instructions intended for independent use outside the framework.
 - Do not load Markdown counterparts for additional context, comparison, or validation unless explicitly requested.
