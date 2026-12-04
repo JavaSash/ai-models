@@ -1,5 +1,5 @@
 
-version: "1.1"
+version: "1.2"
 
 code_quality:
   general:
@@ -11,6 +11,17 @@ code_quality:
     - avoid redundant comments and excessive line wrapping
     - preserve public API contracts unless changes are explicitly required
     - justify new dependencies, technologies, patterns, and coding styles
+
+  formatting:
+    - prefer compact horizontal formatting over unnecessary vertical formatting
+    - keep method declaration parameters on a single line when they fit within the project's line length limit
+    - keep method call arguments on a single line when they fit within the project's line length limit
+    - avoid placing each parameter or argument on a separate line without sufficient justification
+    - apply the same principles to constructors, annotations, and simple expressions
+    - use multiline formatting when required by line length limits, expression complexity, or readability
+    - prioritize readability over compactness
+    - follow established project formatting conventions
+    - do not reformat unrelated code
 
   technology_and_pattern_consistency:
     - prioritize established project technologies, APIs, patterns, and implementation approaches
