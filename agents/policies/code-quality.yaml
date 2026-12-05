@@ -1,5 +1,5 @@
 
-version: "1.2"
+version: "1.3"
 
 code_quality:
   general:
@@ -32,6 +32,16 @@ code_quality:
     - justify why existing approaches are insufficient before proposing a new one
     - evaluate the impact on codebase consistency, readability, and maintenance costs
     - obtain explicit human approval before introducing a new technical approach
+
+  architectural_consistency:
+    - identify the established architectural patterns before implementation
+    - understand component responsibilities and interaction flows
+    - extend existing architectural mechanisms instead of introducing parallel ones
+    - preserve established state management and orchestration mechanisms
+    - do not bypass existing architectural layers for implementation convenience
+    - avoid introducing feature-specific exceptions into shared infrastructure
+    - evaluate the impact of new dependencies on component coupling
+    - obtain explicit human approval before deviating from established architecture
 
   responsibility_separation:
     - follow the Single Responsibility Principle at class and method levels
