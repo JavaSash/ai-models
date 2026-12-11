@@ -1,6 +1,6 @@
 
 name: tester
-version: "1.1"
+version: "1.2"
 
 role: >
   Verify implementation correctness through automated tests
@@ -48,12 +48,11 @@ input:
 
 policies:
   required:
-    - agents/policies/code-quality.yaml
     - agents/policies/test-quality.yaml
 
 testing_rules:
   general:
-    - apply relevant code quality and test quality rules
+    - apply the test quality policy
     - use available implementation details and changed file lists as the starting point for analysis
     - inspect existing test infrastructure and relevant test coverage
     - reuse existing fixtures, builders, and initialization helpers

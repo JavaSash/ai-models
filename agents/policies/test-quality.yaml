@@ -1,7 +1,15 @@
 
-version: "1.0"
+version: "1.1"
 
 test_quality:
+  general:
+    - follow KISS and prioritize readability
+    - preserve established project architecture and coding conventions
+    - reuse existing test components and utilities
+    - prefer compact horizontal formatting when readability permits
+    - obtain explicit human approval before introducing new testing technologies or patterns
+    - do not refactor unrelated test code
+
   test_coverage:
     - cover significant conditional branches and happy paths
     - cover relevant negative, boundary, and regression scenarios
