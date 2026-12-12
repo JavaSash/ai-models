@@ -1,5 +1,5 @@
 
-version: "1.4"
+version: "1.5"
 
 code_quality:
   general:
@@ -88,9 +88,29 @@ code_quality:
       - place companion object at the beginning of the Kotlin class body after constructors and initialization blocks
       - group related methods within their visibility section
       - define data classes as separate top-level classes
-      - allow related Kotlin data classes in a single file
-      - do not group unrelated data classes
       - preserve existing project conventions unless restructuring is required
+
+  file_organization:
+    - place each Kotlin class containing business or application logic in a separate file named after the class
+    - allow grouping logically related data classes and their associated enums in a single file
+    - do not mix classes containing logic with other top-level data classes, enums, or extension functions
+    - place standalone enums in separate files unless they belong to a cohesive group of data classes
+    - name files according to their primary responsibility
+    - do not use Kotlin multi-declaration support as a reason to combine unrelated declarations
+    - do not reorganize unrelated existing files outside the task scope
+
+  extension_functions:
+    - centralize extension and other top-level utility functions in the utils package of each microservice or independent module
+    - group utility functions by their functional responsibility
+    - place entity conversion and mapping functions in Mappers.kt
+    - place validation functions in Validators.kt
+    - place formatting functions in Formatters.kt
+    - use separate purpose-specific files for other categories of utility functions
+    - do not distribute utility functions across feature-specific packages
+    - reuse existing utility files instead of creating duplicates
+    - do not mix unrelated categories of utility functions in the same file
+    - do not move business logic into utility functions
+    - preserve module and architectural layer boundaries
 
   security_and_reliability:
     context:
