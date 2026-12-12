@@ -1,5 +1,5 @@
 
-version: "1.3"
+version: "1.4"
 
 code_quality:
   general:
@@ -36,6 +36,10 @@ code_quality:
   architectural_consistency:
     - identify the established architectural patterns before implementation
     - understand component responsibilities and interaction flows
+    - identify the owner of each affected responsibility
+    - distinguish business decisions, orchestration, state management, and infrastructure operations
+    - evaluate responsibility boundaries across the entire affected interaction flow
+    - preserve architectural invariants across implementation and correction iterations
     - extend existing architectural mechanisms instead of introducing parallel ones
     - preserve established state management and orchestration mechanisms
     - do not bypass existing architectural layers for implementation convenience

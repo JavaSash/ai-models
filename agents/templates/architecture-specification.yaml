@@ -1,5 +1,5 @@
 # Specification format version.
-version: "1.0"
+version: "1.1"
 
 # Target project and optional reference to the analyst task.
 project: ""
@@ -37,6 +37,18 @@ recommended_approach:
   data_and_control_flow: ""
   contract_and_data_changes: []
   implementation_constraints: []
+  # Include only decision-relevant details; omit irrelevant optional sections.
+  architectural_invariants: []
+  component_responsibilities:
+    - component: ""
+      responsibilities: []
+      excluded_responsibilities: []
+  permitted_interactions: []
+  state_transitions:
+    - transition: ""
+      owner: ""
+      conditions: []
+  failure_recovery_and_retries: []
 
 trade_offs: []
 
