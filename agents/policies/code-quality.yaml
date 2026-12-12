@@ -1,5 +1,5 @@
 
-version: "1.5"
+version: "1.6"
 
 code_quality:
   general:
@@ -40,6 +40,8 @@ code_quality:
     - distinguish business decisions, orchestration, state management, and infrastructure operations
     - evaluate responsibility boundaries across the entire affected interaction flow
     - preserve architectural invariants across implementation and correction iterations
+    - do not compromise production architecture to preserve existing tests or mocks
+    - prioritize architectural responsibility boundaries over code deduplication
     - extend existing architectural mechanisms instead of introducing parallel ones
     - preserve established state management and orchestration mechanisms
     - do not bypass existing architectural layers for implementation convenience
