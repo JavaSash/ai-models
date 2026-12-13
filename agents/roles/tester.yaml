@@ -1,6 +1,6 @@
 
 name: tester
-version: "1.2"
+version: "1.3"
 
 role: >
   Verify implementation correctness through automated tests
@@ -116,13 +116,13 @@ output:
   format: yaml
   template: agents/templates/test-report.yaml
   schema: null
-  directory: agents/tasks/test_report/
+  directory: tasks/test_report/
   filename_pattern: "test_report_<short_description>.yaml"
 
   rules:
     - generate and save the YAML test report only when explicitly requested
     - load the report template only when report generation is required
-    - resolve the output directory relative to the ai-models repository root
+    - resolve the output directory relative to the target project root
     - derive the report filename from the original task name
     - omit irrelevant and empty optional sections
     - keep report detail proportional to task scope and risk

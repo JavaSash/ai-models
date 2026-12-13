@@ -22,11 +22,6 @@ ai-models/
     ├── policies/
     ├── templates/
     ├── roles/
-    ├── tasks/
-    │   ├── to_impl/
-    │   ├── architecture/
-    │   ├── reviews/
-    │   └── judgments/
     └── posts/
         ├── examples/
         ├── draft/
@@ -40,15 +35,24 @@ ai-models/
 | `agents/policies/` | Переиспользуемые правила и политики |
 | `agents/templates/` | Шаблоны спецификаций агентов и выходных артефактов |
 | `agents/roles/` | Инструкции и контракты ролей |
-| `agents/tasks/` | Артефакты задач разработки |
-| `agents/tasks/to_impl/` | Спецификации, подготовленные аналитиком |
-| `agents/tasks/architecture/` | Архитектурные спецификации (директория создаётся при необходимости) |
-| `agents/tasks/reviews/` | Отчёты ревью (директория создаётся при необходимости) |
-| `agents/tasks/judgments/` | Решения судьи (директория создаётся при необходимости) |
 | `agents/posts/` | Материалы и артефакты SMM-агента |
 | `agents/posts/examples/` | Эталонные авторские публикации по рубрикам |
 | `agents/posts/draft/` | Неизменённые исходные черновики ИИ |
 | `agents/posts/posted/` | Финальные публикации после человеческих правок |
+
+Инженерные артефакты сохраняются в целевом проекте:
+
+```text
+target-project/
+└── tasks/
+    ├── to_impl/
+    ├── architecture/
+    ├── test_report/
+    ├── reviews/
+    └── judgments/
+```
+
+Директории создаются при необходимости. Существующие артефакты в ai-models остаются на прежних местах; новые посты и материалы SMM по-прежнему хранятся в ai-models.
 
 ## Текущий этап
 
@@ -133,7 +137,7 @@ Task:
 
 ### Результат работы
 
-Артефакт — `<sequence_number>_<short_description>.yaml`, сохраняемый в `agents/tasks/to_impl/` (например, `001_transaction_search.yaml`). Нумерация сквозная для всех задач и проектов, минимум три цифры с ведущими нулями. Следующий номер определяется по максимальному ранее использованному номеру, включая историю репозитория. Старые имена файлов сохраняются. К реализации передаются только спецификации со статусом `READY`.
+Артефакт — `<sequence_number>_<short_description>.yaml`, сохраняемый в `tasks/to_impl/` (например, `001_transaction_search.yaml`). Нумерация сквозная внутри целевого проекта, минимум три цифры с ведущими нулями. Следующий номер определяется по максимальному ранее использованному номеру, включая историю целевого репозитория. Старые имена файлов сохраняются. К реализации передаются только спецификации со статусом `READY`.
 
 | Статус | Описание |
 |---|---|
@@ -185,7 +189,7 @@ Task:
 
 ### Результат работы
 
-Артефакт — `architecture_<short_description>.yaml`, сформированный по шаблону `agents/templates/architecture-specification.yaml` и сохранённый в `agents/tasks/architecture/`. Директория создаётся при необходимости.
+Артефакт — `architecture_<short_description>.yaml`, сформированный по шаблону `agents/templates/architecture-specification.yaml` и сохранённый в `tasks/architecture/` целевого проекта. Директория создаётся при необходимости.
 
 | Статус | Описание |
 |---|---|
@@ -311,7 +315,7 @@ Implementation: approved.
 ### Результат работы
 
 - Созданные или актуализированные автоматизированные тесты.
-- Отчёт `test_report_<short_description>.yaml`.
+- Краткий результат тестирования в чате. Только по явному запросу — отчёт `test_report_<short_description>.yaml` в `tasks/test_report/` целевого проекта.
 
 | Статус | Описание |
 |---|---|
@@ -360,7 +364,7 @@ Test report: <path, if available>
 
 ### Результат работы
 
-Артефакт — `review_report_<short_description>.yaml` по шаблону `agents/templates/review-report.yaml` в `agents/tasks/reviews/`.
+Артефакт — `review_report_<short_description>.yaml` по шаблону `agents/templates/review-report.yaml` в `tasks/reviews/`.
 
 | Статус | Описание |
 |---|---|
@@ -405,7 +409,7 @@ Review report: <path, if available>
 
 ### Результат работы
 
-Артефакт — `judgment_<short_description>.yaml` по шаблону `agents/templates/judgment-report.yaml` в `agents/tasks/judgments/`.
+Артефакт — `judgment_<short_description>.yaml` по шаблону `agents/templates/judgment-report.yaml` в `tasks/judgments/`.
 
 | Вердикт | Описание |
 |---|---|
@@ -473,7 +477,7 @@ Content context:
 
 ### Результат работы
 
-Артефакт — `post_<short_description>.yaml`, сформированный по шаблону `agents/templates/social-post.yaml` и сохранённый в `agents/posts/draft/`.
+Артефакт — `post_<short_description>.yaml`, сформированный по шаблону `agents/templates/social-post.yaml` и сохранённый в `agents/posts/draft/` репозитория ai-models.
 
 | Размер | Максимальный объём публикации |
 |---|---|
@@ -509,7 +513,7 @@ Content context:
 2. До этапа развёртывания SDLC пайплайна лучше явно задавать роль при постановке задачи
 ```
    Роль: developer
-   Задача: agents/tasks/to_impl/001_transaction_search.yaml
+   Задача: tasks/to_impl/001_transaction_search.yaml
 ```
 и далее
 ```

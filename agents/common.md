@@ -85,7 +85,13 @@
 - Do not claim successful completion without verification.
 - Generate output artifacts only when required by the assigned role or explicitly requested by the user.
 - Respect role-specific conditions for artifact generation.
-- Save artifacts to the directory defined in the agent specification, relative to the ai-models repository root.
+- Resolve role specifications, policies, and templates relative to the ai-models repository root.
+- Save engineering artifacts in the target project repository.
+- Resolve artifact output directories relative to the target project root unless explicitly specified otherwise by the role.
+- Save social post artifacts in the ai-models repository.
+- Identify the target project root from the task context rather than assuming the current working directory is its root.
+- Do not use ai-models as a fallback destination when the target project is unknown or unavailable.
+- Report an unresolved target project location as a blocker when artifact generation is required.
 - Create the output directory if it does not exist.
 - Do not overwrite existing artifacts without explicit approval.
 

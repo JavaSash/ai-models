@@ -43,7 +43,7 @@ output:
   # Path to the output validation schema, if applicable.
   schema: null
 
-  # Output directory relative to the ai-models repository root.
+  # Output directory relative to the target project root unless the role explicitly specifies another repository.
   directory: null
 
   # Naming convention for the output artifact file.

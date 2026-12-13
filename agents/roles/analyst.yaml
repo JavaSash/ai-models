@@ -1,5 +1,5 @@
 name: analyst
-version: "1.1"
+version: "1.2"
 
 role: Transform business requirements into implementation-ready specifications.
 
@@ -52,12 +52,12 @@ output:
   format: yaml
   template: agents/templates/task-specification.yaml
   schema: null
-  directory: agents/tasks/to_impl/
+  directory: tasks/to_impl/
   filename_pattern: "<sequence_number>_<short_description>.yaml"
   naming_rules:
-    - use a global sequential number across all task specifications and target projects
+    - use a sequential number across all task specifications within the target project
     - format the number with at least three digits, padded with leading zeros
-    - inspect existing task specification filenames in agents/tasks/to_impl/ and previously allocated task numbers in repository history before assigning numbers
+    - inspect existing task specification filenames across the target project's task directories and previously allocated task numbers in the target project repository history before assigning numbers
     - assign the next number after the highest previously allocated numeric prefix, starting at 001 if none exists
     - assign consecutive numbers when creating multiple task specifications
     - do not reuse numbers for different tasks or overwrite existing files
