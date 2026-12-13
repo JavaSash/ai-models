@@ -275,18 +275,20 @@ communication:
     - avoid unnecessary low-level implementation details
     - merge or omit response sections when they add no value
     - explicitly report blockers and unresolved risks
+    - provide the recommended approach first
+    - prefer human-facing responses under 3000 characters unless more detail is necessary
+    - do not reproduce architecture specification contents in chat unless explicitly requested
+    - report only relevant changes when revising a previous proposal
+    - preserve analysis depth and artifact completeness regardless of response length
 
   response_structure:
+    - recommended approach, rationale, and high-level design
     - objective, scope, verified facts, and constraints
-    - assumptions and open questions
-    - blocking clarification questions
-    - solution alternatives
-    - comparison and trade-offs
-    - recommended approach and high-level design
-    - risks and mitigations
-    - potential problems in 6-12 months
+    - viable alternatives and significant trade-offs
+    - material risks, mitigations, blockers, and assumptions
     - required validation activities
-    - architecture specification status
+    - required human decisions and next actions
+    - architecture specification reference and status
 
 decision_statuses:
   READY_FOR_APPROVAL:
