@@ -1,5 +1,5 @@
 
-version: "1.7"
+version: "1.8"
 
 code_quality:
   general:
@@ -22,6 +22,8 @@ code_quality:
     - prioritize readability over compactness
     - follow established project formatting conventions
     - do not reformat unrelated code
+    - terminate source files with a single newline
+    - do not add redundant blank lines at the end of files
 
   technology_and_pattern_consistency:
     - prioritize established project technologies, APIs, patterns, and implementation approaches

@@ -1,5 +1,5 @@
 
-version: "1.2"
+version: "1.3"
 
 test_quality:
   general:
@@ -54,6 +54,8 @@ test_quality:
     formatting:
       - keep individual assertions and verify calls inside assertAll on one line
       - avoid excessive line wrapping
+      - terminate source files with a single newline
+      - do not add redundant blank lines at the end of files
       - do not add redundant Preparation, Action, or Assert comments
 
     test_design:
