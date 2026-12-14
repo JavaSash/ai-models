@@ -1,5 +1,5 @@
 
-version: "1.6"
+version: "1.7"
 
 code_quality:
   general:
@@ -70,6 +70,17 @@ code_quality:
     - use appropriate JsonNaming strategies for JSON DTOs
     - use "companion object : KLogging()" for class-level logging
     - prefer existing libraries and project utilities
+
+  exception_handling:
+    - do not use Kotlin require() or requireNotNull()
+    - use explicit validation with appropriate custom exceptions
+    - reuse existing project exception classes and hierarchies
+    - prefer general-purpose exceptions for semantically equivalent failure scenarios
+    - avoid entity-specific exceptions when a shared exception is sufficient
+    - introduce specialized exceptions only when distinct error handling is required
+    - provide meaningful exception messages without exposing sensitive data
+    - preserve existing exception handling mechanisms and API error contracts
+    - do not refactor unrelated exception handling outside the task scope
 
   spring_boot:
     - respect service, repository, controller, and integration boundaries

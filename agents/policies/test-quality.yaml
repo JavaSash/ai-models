@@ -1,5 +1,5 @@
 
-version: "1.1"
+version: "1.2"
 
 test_quality:
   general:
@@ -27,6 +27,13 @@ test_quality:
       - do not use mock() or assertThat
       - use whenever to configure mock behavior
       - use verify to check relevant mock interactions
+
+    exception_handling:
+      - do not use Kotlin require() or requireNotNull()
+      - use test assertions to verify test preconditions and expected behavior
+      - reuse existing project exceptions when simulating application failures
+      - verify expected exception types and relevant error details
+      - do not introduce redundant exception classes
 
     assertions:
       - use assertAll for multiple assertions or verifications
