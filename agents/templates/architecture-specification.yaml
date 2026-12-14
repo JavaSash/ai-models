@@ -1,5 +1,5 @@
 # Architecture specification format.
-version: "2.0"
+version: "2.1"
 project: ""
 task_reference: null
 title: ""
@@ -22,6 +22,17 @@ decisions:
     addresses: [F1]
     decision: ""
     rationale: ""
+
+# Required for changes to existing architectural flows; omit empty fields.
+# Reference source paths or symbols; explain if no analogous flow exists.
+architecture_alignment:
+  reference_flow: ""
+  reuse: []
+  extend: []
+  introduce:
+    - component: ""
+      rationale: ""
+  remove: []
 
 # Optional sections: omit when empty or redundant.
 # Describe only changed contracts, interactions and state transitions.
