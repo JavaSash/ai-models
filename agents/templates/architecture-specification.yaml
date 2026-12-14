@@ -1,76 +1,39 @@
-# Specification format version.
-version: "1.1"
-
-# Target project and optional reference to the analyst task.
+# Architecture specification format.
+version: "2.0"
 project: ""
 task_reference: null
 title: ""
-objective: ""
-scope: ""
-
 # READY_FOR_APPROVAL | BLOCKED | NEEDS_VALIDATION
 status: ""
 
-# Existing architecture and evidence relevant to the decision.
-current_architecture: ""
-verified_facts: []
+# Objective, scope and relevant baseline; label material assumptions.
+context: ""
+
+# Verified problems and evidence; omit if not applicable to a new design.
+findings:
+  - id: F1
+    location: ""
+    problem: ""
+    impact: ""
+
+# Proposed decisions and rationale; addresses is optional.
+decisions:
+  - id: D1
+    addresses: [F1]
+    decision: ""
+    rationale: ""
+
+# Optional sections: omit when empty or redundant.
+# Describe only changed contracts, interactions and state transitions.
+target_design: ""
 constraints: []
-nonfunctional_requirements: []
-acceptance_criteria: []
-assumptions: []
+alternatives: []
+risks: []
+# Architecture-specific checks; identify approval blockers where applicable.
+validation: []
 open_questions: []
 blockers: []
 
-# Viable alternatives; omit unnecessary comparisons.
-alternatives:
-  - name: ""
-    description: ""
-    advantages: []
-    disadvantages: []
-    risks: []
-
-# Recommended design; leave unresolved sections empty if blocked.
-recommended_approach:
-  summary: ""
-  rationale: ""
-  components: []
-  data_and_control_flow: ""
-  contract_and_data_changes: []
-  implementation_constraints: []
-  # Include only decision-relevant details; omit irrelevant optional sections.
-  architectural_invariants: []
-  component_responsibilities:
-    - component: ""
-      responsibilities: []
-      excluded_responsibilities: []
-  permitted_interactions: []
-  state_transitions:
-    - transition: ""
-      owner: ""
-      conditions: []
-  failure_recovery_and_retries: []
-
-trade_offs: []
-
-# Concrete failure scenarios, consequences, and mitigations.
-risks:
-  - scenario: ""
-    impact: ""
-    mitigation: ""
-
-# Material risks over the next 6-12 months.
-future_risks: []
-
-# Required checks; distinguish approval blockers from implementation-stage checks.
-validation:
-  - activity: ""
-    expected_result: ""
-    required_before_approval: false
-
-reconsideration_conditions: []
-
-# Human approval is separate from READY_FOR_APPROVAL.
-# Record approval only when explicitly provided by the user.
+# Approval requires explicit human confirmation.
 human_approval:
   approved: false
-  notes: ""

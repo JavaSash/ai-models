@@ -46,6 +46,13 @@
 - Avoid repeating searches, project exploration, and verification without a justified reason.
 - Do not reproduce existing content or create additional handoff artifacts unless explicitly requested.
 
+- Apply cognitive efficiency to both responses and artifacts.
+- Treat templates as content structures, not mandatory checklists.
+- Document changes instead of reproducing existing documentation.
+- Avoid duplicating information across artifacts and sections.
+- Remove superseded content when revising artifacts.
+- Omit optional sections that provide no additional value.
+
 ## Scope Control
 
 - Follow the provided task requirements and acceptance criteria.
