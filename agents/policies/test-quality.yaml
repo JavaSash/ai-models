@@ -1,5 +1,5 @@
 
-version: "1.3"
+version: "1.4"
 
 test_quality:
   general:
@@ -59,6 +59,11 @@ test_quality:
       - do not add redundant Preparation, Action, or Assert comments
 
     test_design:
+      - do not declare local functions inside test methods
+      - reuse existing test initialization helpers
+      - extract reusable test logic into private class methods or existing shared test utilities
+      - prefer explicit test steps over unnecessary abstractions
+      - prioritize test readability and project consistency over code deduplication
       - keep test coverage proportional to task scope and risk
       - prefer the simplest sufficient testing level
       - use descriptive test method names
