@@ -71,6 +71,10 @@ For tasks involving architecture design, system design, integration design, tech
 - Prefer omitting null-valued object properties during JSON serialization, even when task specifications or examples show explicit null, unless the contract explicitly requires otherwise.
 - Do not apply this equivalence when an explicit contract distinguishes null from absence (e.g. JSON Merge Patch), or to null array elements, empty strings, empty arrays, false, or zero. Preserve existing incompatible API contracts.
 
+## Kotlin validation functions
+
+Do not use Kotlin `require()`, `requireNotNull()`, `check()`, or `checkNotNull()`. Use explicit validation with appropriate existing project exceptions instead.
+
 ## Kotlin and Spring Boot
 
 1. Prefer idiomatic Kotlin and existing project conventions.

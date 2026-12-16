@@ -1,5 +1,5 @@
 
-version: "1.9"
+version: "1.10"
 
 code_quality:
   general:
@@ -79,7 +79,7 @@ code_quality:
     - prefer existing libraries and project utilities
 
   exception_handling:
-    - do not use Kotlin require() or requireNotNull()
+    - do not use Kotlin require(), requireNotNull(), check(), or checkNotNull()
     - use explicit validation with appropriate custom exceptions
     - reuse existing project exception classes and hierarchies
     - prefer general-purpose exceptions for semantically equivalent failure scenarios

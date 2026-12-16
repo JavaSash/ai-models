@@ -19,6 +19,10 @@ Apply these instructions when creating or modifying tests.
 - Compare expected and actual JSON semantically using this equivalence; do not report a defect or fail an assertion solely because an optional null-valued property is absent or present as null. Preserve assertions for non-null values and explicit contract exceptions.
 - Do not apply this equivalence when an explicit contract distinguishes null from absence (e.g. JSON Merge Patch), or to null array elements, empty strings, empty arrays, false, or zero. Preserve existing incompatible API contracts.
 
+## Kotlin validation functions
+
+Do not use Kotlin `require()`, `requireNotNull()`, `check()`, or `checkNotNull()`. Use JUnit assertions to verify test preconditions and expected behavior instead.
+
 ## Test data
 
 9. Move values reused across multiple test methods into constants in the test class companion object when appropriate.

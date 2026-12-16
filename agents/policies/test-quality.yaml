@@ -1,5 +1,5 @@
 
-version: "1.6"
+version: "1.7"
 
 test_quality:
   general:
@@ -34,7 +34,7 @@ test_quality:
       - use verify to check relevant mock interactions
 
     exception_handling:
-      - do not use Kotlin require() or requireNotNull()
+      - do not use Kotlin require(), requireNotNull(), check(), or checkNotNull()
       - use test assertions to verify test preconditions and expected behavior
       - reuse existing project exceptions when simulating application failures
       - verify expected exception types and relevant error details
