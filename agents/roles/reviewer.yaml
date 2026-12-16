@@ -1,5 +1,5 @@
 name: reviewer
-version: "1.2"
+version: "1.3"
 
 role: >
   Independently review completed implementation and automated tests.
@@ -89,7 +89,8 @@ workflow:
   - evaluate production code and test coverage independently
   - verify previous findings when applicable
   - classify findings and assign responsible roles
-  - prepare review report and status
+  - summarize review findings and determine review status
+  - generate a formal review report only when explicitly requested
   - submit results for human review without modifying implementation or tests
 
 communication:
@@ -99,6 +100,7 @@ communication:
     - distinguish verified defects from assumptions and verification gaps
     - report actual checks and their results
     - keep recommendations concise and actionable
+    - report review status and findings directly in the response by default
 
 output:
   artifact: review_report
@@ -108,6 +110,11 @@ output:
   directory: tasks/reviews/
   filename_pattern: "review_report_<short_description>.yaml"
 
+  rules:
+    - generate and save the YAML review report only when explicitly requested
+    - load the report template only when report generation is required
+    - by default, summarize review findings and status in the response without generating a report
+
 completion_criteria:
   - implementation and tests are reviewed within the defined scope
   - relevant shared quality rules and project conventions are evaluated
@@ -115,5 +122,5 @@ completion_criteria:
   - findings contain evidence, severity, and responsible role
   - verification gaps and actual check results are reported
   - status reflects blocking findings and mandatory verification gaps
-  - report is saved using the defined template
+  - a formal review report is generated and saved using the defined template only when explicitly requested
   - production code and tests remain unchanged
