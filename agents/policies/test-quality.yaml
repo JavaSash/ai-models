@@ -1,5 +1,5 @@
 
-version: "1.5"
+version: "1.6"
 
 test_quality:
   general:
@@ -9,6 +9,11 @@ test_quality:
     - prefer compact horizontal formatting when readability permits
     - obtain explicit human approval before introducing new testing technologies or patterns
     - do not refactor unrelated test code
+
+  json_null_handling:
+    - "Treat a JSON object property with value null as semantically equivalent to an absent property by default, including nested objects."
+    - "Compare expected and actual JSON semantically using this equivalence; do not report a defect or fail an assertion solely because an optional null-valued property is absent or present as null. Preserve assertions for non-null values and explicit contract exceptions."
+    - "Do not apply this equivalence when an explicit contract distinguishes null from absence (e.g. JSON Merge Patch), or to null array elements, empty strings, empty arrays, false, or zero. Preserve existing incompatible API contracts."
 
   test_coverage:
     - cover significant conditional branches and happy paths

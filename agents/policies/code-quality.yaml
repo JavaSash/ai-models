@@ -1,5 +1,5 @@
 
-version: "1.8"
+version: "1.9"
 
 code_quality:
   general:
@@ -11,6 +11,11 @@ code_quality:
     - avoid redundant comments and excessive line wrapping
     - preserve public API contracts unless changes are explicitly required
     - justify new dependencies, technologies, patterns, and coding styles
+
+  json_null_handling:
+    - "Treat a JSON object property with value null as semantically equivalent to an absent property by default, including nested objects."
+    - "Prefer omitting null-valued object properties during JSON serialization, even when task specifications or examples show explicit null, unless the contract explicitly requires otherwise."
+    - "Do not apply this equivalence when an explicit contract distinguishes null from absence (e.g. JSON Merge Patch), or to null array elements, empty strings, empty arrays, false, or zero. Preserve existing incompatible API contracts."
 
   formatting:
     - prefer compact horizontal formatting over unnecessary vertical formatting

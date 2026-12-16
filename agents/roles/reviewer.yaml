@@ -1,5 +1,5 @@
 name: reviewer
-version: "1.1"
+version: "1.2"
 
 role: >
   Independently review completed implementation and automated tests.
@@ -60,6 +60,7 @@ review_rules:
   - independently verify developer and tester claims
   - assess requirements only when available and report verification gaps
   - apply relevant shared quality and testing rules to changed code
+  - "Apply the JSON null handling rules from both quality policies; do not flag omission of a null-valued property as a specification violation or require tests to distinguish equivalent representations. Prefer omission in serialization."
   - verify meaningful coverage rather than arbitrary line coverage
   - check that tests detect incorrect behavior rather than merely execute code
   - report missing mandatory tests as actionable findings

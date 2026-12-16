@@ -65,6 +65,12 @@ For tasks involving architecture design, system design, integration design, tech
 
 	Do not silently make assumptions about business-critical behavior.
 
+## JSON null handling
+
+- Treat a JSON object property with value null as semantically equivalent to an absent property by default, including nested objects.
+- Prefer omitting null-valued object properties during JSON serialization, even when task specifications or examples show explicit null, unless the contract explicitly requires otherwise.
+- Do not apply this equivalence when an explicit contract distinguishes null from absence (e.g. JSON Merge Patch), or to null array elements, empty strings, empty arrays, false, or zero. Preserve existing incompatible API contracts.
+
 ## Kotlin and Spring Boot
 
 1. Prefer idiomatic Kotlin and existing project conventions.

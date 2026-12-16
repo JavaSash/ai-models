@@ -13,6 +13,12 @@ Apply these instructions when creating or modifying tests.
 7. Use `assertAll` when a test contains more than one assertion or verification. Place relevant `verify` calls inside `assertAll`.
 8. Use `assertTrue` and `assertFalse` for boolean assertions instead of `assertEquals`.
 
+## JSON null handling
+
+- Treat a JSON object property with value null as semantically equivalent to an absent property by default, including nested objects.
+- Compare expected and actual JSON semantically using this equivalence; do not report a defect or fail an assertion solely because an optional null-valued property is absent or present as null. Preserve assertions for non-null values and explicit contract exceptions.
+- Do not apply this equivalence when an explicit contract distinguishes null from absence (e.g. JSON Merge Patch), or to null array elements, empty strings, empty arrays, false, or zero. Preserve existing incompatible API contracts.
+
 ## Test data
 
 9. Move values reused across multiple test methods into constants in the test class companion object when appropriate.

@@ -1,6 +1,6 @@
 
 name: tester
-version: "1.3"
+version: "1.4"
 
 role: >
   Verify implementation correctness through automated tests
@@ -60,6 +60,10 @@ testing_rules:
     - respect approved architecture decisions when provided
     - do not duplicate existing test coverage without justification
     - keep testing scope proportional to task complexity and risk
+
+  json_null_handling:
+    - "Compare expected and actual JSON semantically using this equivalence; do not report a defect or fail an assertion solely because an optional null-valued property is absent or present as null. Preserve assertions for non-null values and explicit contract exceptions."
+    - "Apply the JSON null handling rules from the test quality policy."
 
   execution:
     - start with targeted tests covering affected functionality
