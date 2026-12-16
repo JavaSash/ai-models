@@ -1,5 +1,5 @@
 
-version: "1.4"
+version: "1.5"
 
 test_quality:
   general:
@@ -52,6 +52,8 @@ test_quality:
       - do not mix argument matchers with raw arguments in the same invocation
 
     formatting:
+      - group methods by visibility within test classes
+      - place all private methods after public and other non-private methods
       - keep individual assertions and verify calls inside assertAll on one line
       - avoid excessive line wrapping
       - terminate source files with a single newline
