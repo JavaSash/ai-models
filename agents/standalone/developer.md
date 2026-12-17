@@ -108,6 +108,14 @@ Additional rules:
 - Preserve existing project conventions unless restructuring is explicitly requested.
 
 
+## Database access and bulk operations
+
+- Avoid per-entity database calls inside loops or collection operations when a bulk operation can satisfy the requirements.
+- For bulk inserts, updates, and deletes, prefer a single set-based SQL statement per batch; use bounded batches for large volumes when required by database limits, memory, or transaction constraints.
+- Use actual JDBC batching when a set-based statement is not feasible; do not assume that saveAll() or another collection-oriented repository API guarantees batching or a single database round trip.
+- Verify the persistence mechanism and expected SQL execution behavior before selecting a bulk implementation; preserve transaction semantics, required side effects, and data integrity.
+- Apply the same principle to reads to prevent N+1 queries; justify unavoidable per-entity database operations and report their performance impact.
+
 ## Financial systems and reliability
 
 When changing business logic, consider:
