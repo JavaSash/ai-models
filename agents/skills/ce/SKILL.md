@@ -1,6 +1,6 @@
 ---
-name: cognitive-efficiency
-description: Apply cognitive efficiency and concise communication instructions when explicitly requested, including via $cognitive-efficiency.
+name: ce
+description: Apply cognitive efficiency and concise communication instructions when explicitly requested, including via $ce.
 ---
 
 # Cognitive efficiency
