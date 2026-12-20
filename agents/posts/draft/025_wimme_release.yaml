@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: DEV_DIARY
 size: M
@@ -40,3 +40,11 @@ visual_suggestions:
   - "Коллаж из скриншотов интерфейсов 0.1.0 и 0.2.0 с подписями «Было» и «Стало»."
 review_notes:
   - "Перед публикацией подтвердить готовность релиза и его развёртывание."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — мой Telegram-бот для учёта доходов и расходов, историю разработки которого я веду в этом блоге.
+
+image_prompt: |-
+  A modest software workshop where a rough cardboard prototype transforms into a polished pocket budgeting tool, with a developer adjusting its controls. Celebratory editorial illustration, no fake app screenshots, logos or text.

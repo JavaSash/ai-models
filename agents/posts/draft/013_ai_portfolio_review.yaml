@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: PERSONAL_FINANCE
 size: M
@@ -26,3 +26,11 @@ sources:
   - "Личный диалог «Долгосрочное инвестирование в РФ», август 2025 — ноябрь 2026"
 review_notes:
   - "Перед публикацией сверить детали личного опыта и процентные ориентиры с исходным диалогом. Денежные суммы намеренно исключены."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Ранее я сформулировал долгосрочную стратегию с целевыми долями акций, облигаций, золота и денежного резерва.
+
+image_prompt: |-
+  A small investor balancing four different asset-shaped weights on a tabletop scale before adding a single coin. Calm editorial illustration, no numbers or financial advice.

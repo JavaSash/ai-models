@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: S
@@ -12,3 +12,11 @@ content: |-
   Не всякая задача требует целого SDLC.
 sources:
   - "https://github.com/JavaSash/ai-models/blob/main/agents/roles/lite.yaml"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В моём экспериментальном ИИ-отделе разные роли получают разные наборы инструкций в зависимости от задачи.
+
+image_prompt: |-
+  A tiny maintenance robot tightening one loose screw on a document stand while an enormous unused construction crane towers behind it. Minimal witty illustration, no readable text.

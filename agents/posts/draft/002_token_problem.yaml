@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -20,3 +20,11 @@ content: |-
   Пока назвал это утечкой токенов, хотя ещё предстоит выяснить, утечка ли это вообще.
 sources:
   - "Обсуждение реализации фильтров поиска транзакций Wimme и расхода токенов"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — мой Telegram-бот для учёта доходов и расходов, на котором я экспериментирую с агентной разработкой.
+
+image_prompt: |-
+  A developer inspecting a leaking transparent pipeline filled with glowing token-like beads, connected to a coding workstation and stacks of instruction sheets. Playful technical editorial art, landscape, no numbers or text.

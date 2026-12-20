@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: PERSONAL_FINANCE
 size: M
@@ -24,3 +24,11 @@ sources:
   - "Личный диалог «Долгосрочное инвестирование в РФ», август 2025 — ноябрь 2026"
 review_notes:
   - "Перед публикацией сверить детали личного опыта и процентные ориентиры с исходным диалогом. Денежные суммы намеренно исключены."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Финансовая рубрика канала — это мой личный опыт управления деньгами, а не подбор готовых инвестиционных рекомендаций.
+
+image_prompt: |-
+  A long winding path through a miniature landscape of diversified assets represented by trees, bonds, gold and a cash reserve, with a person steadily planting along the way. Calm editorial illustration, no percentages or promises.

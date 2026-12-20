@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: L
@@ -37,3 +37,11 @@ sources:
   - "Черновики 009–015 и 018; обсуждение поиска тем в текущем диалоге"
 review_notes:
   - "Исторические диалоги повторно не проверялись; источником анализа были черновики публикаций."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Тематика «Кода и кошелька» объединяет разработку собственного продукта, личные финансы и эксперименты с ИИ.
+
+image_prompt: |-
+  A digital archaeologist brushing dust off layers of old chat bubbles, uncovering miniature artifacts of a car, books, a floor sample and a coin. Playful cinematic editorial illustration, no text.

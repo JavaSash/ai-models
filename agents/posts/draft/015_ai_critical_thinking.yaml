@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -27,3 +27,11 @@ content: |-
   Хотя и аргументы самого ИИ тоже стоит подвергать краш-тесту 😁
 sources:
   - "Личный диалог с ChatGPT от 18.04.2026 о confirmation bias при анализе идеи проекта"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — мой проект приложения для ведения личного бюджета, на котором я проверяю в том числе продуктовые гипотезы.
+
+image_prompt: |-
+  A developer presenting a fragile prototype to two mirrors: one flattering reflection and one honest inspection revealing cracks. Conceptual editorial illustration, subtle humor, no text.

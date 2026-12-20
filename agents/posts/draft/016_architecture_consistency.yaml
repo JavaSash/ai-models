@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -30,3 +30,11 @@ sources:
   - "https://github.com/JavaSash/ai-models/commit/8c1e74db3f7ccc58fac3ad4b4fb9413941ab3f35"
 review_notes:
   - "Эффективность новых правил ещё не измерена."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — Telegram-бот для учёта личных финансов; его пользовательские сценарии построены на управляемых переходах между состояниями.
+
+image_prompt: |-
+  A robot engineer laying an improvised railway beside an existing orderly railway junction while a human architect points to the original tracks. Witty technical metaphor, no labels.

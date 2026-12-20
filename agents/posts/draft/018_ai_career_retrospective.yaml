@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: L
@@ -42,3 +42,11 @@ sources:
   - "https://github.com/JavaSash/ai-models/blob/main/agents/posts/examples/ai.md"
 review_notes:
   - "Перед публикацией сверить содержание и дату диалога за май 2025 года с оригиналом; точная дата обсуждения профессии электрика не установлена."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Я работаю бэкенд-разработчиком на Java и Kotlin; этот пост — взгляд назад на мои профессиональные сомнения.
+
+image_prompt: |-
+  A software developer at a crossroads between an electrician’s toolbox and a coding workstation, with a small AI assistant helping at the workstation. Humorous retrospective editorial art, no text.

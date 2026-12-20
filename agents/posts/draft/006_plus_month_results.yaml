@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -23,3 +23,11 @@ content: |-
   Но по количеству проектов, которыми получается заниматься параллельно, и объёму реализованного функционала результатом первого месяца я доволен.
 sources:
   - "Личный опыт автора за первый месяц использования ChatGPT Plus"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — мой собственный бот для ведения бюджета, а генеалогическое дерево — другой личный программный проект.
+
+image_prompt: |-
+  A developer at a desk with three miniature projects coming alive: a family tree, a budgeting notebook and a publishing desk, linked by a small AI workshop. Optimistic but grounded editorial art, no metrics.

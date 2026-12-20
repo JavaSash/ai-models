@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: L
@@ -36,3 +36,11 @@ sources:
   - "https://github.com/JavaSash/ai-models/blob/main/agents/common.md"
   - "https://github.com/JavaSash/ai-models/blob/main/TODO.md"
   - "Обсуждение оптимизации Developer и Tester"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      ai-models — мой репозиторий инструкций для ИИ-ролей, которые я использую при разработке собственного продукта.
+
+image_prompt: |-
+  A developer tuning a modular machine made of instruction cards, removing redundant gears while keeping a safety inspection gate intact. Warm humorous editorial illustration, wide composition, no text.

@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -31,3 +31,11 @@ content: |-
   Пока аналитик прошёл испытательный срок. Буду допиливать его инструкции по мере использования.
 review_notes:
   - "Подтвердить детали первых экспериментов перед публикацией."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В проекте ai-models я экспериментирую с разделением разработки на специализированные ИИ-роли.
+
+image_prompt: |-
+  A job interview in a small software office: a human developer interviews a robot analyst holding a requirements folder and a magnifying glass over existing code. Warm humorous editorial illustration, no readable text.

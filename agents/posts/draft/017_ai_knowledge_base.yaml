@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -27,3 +27,11 @@ content: |-
 sources:
   - "https://github.com/JavaSash/development-notes"
   - "Диалоги с автором о конспектах development-notes и обучении с телефона"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В этом блоге я делюсь экспериментами с ИИ как инструментом профессионального развития, а не только генерации кода.
+
+image_prompt: |-
+  A person studying on a smartphone while an abstract digital librarian organizes technical books into a neat archive; a separate open notebook represents understanding. Warm editorial illustration, no text.

@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: S
@@ -12,3 +12,11 @@ content: |-
   Пока это инструкции, а не работающий автоматизированный pipeline. Отлаживать новые роли буду отдельно.
 sources:
   - "https://github.com/JavaSash/ai-models/tree/main/agents/roles"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В ai-models я собираю набор инструкций для виртуальной команды, которая помогает мне развивать Wimme — бот для личного бюджета.
+
+image_prompt: |-
+  A tiny software office with a robot architect holding blueprints, a reviewer with a magnifying glass and an arbitrator with scales; a small maintenance bot fixes a README while the others watch. Witty editorial illustration, landscape, no lettering.

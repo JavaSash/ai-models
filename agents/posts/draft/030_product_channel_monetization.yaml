@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: DEV_DIARY
 size: L
@@ -61,3 +61,11 @@ review_notes:
   - "149 рублей — условная цена для сценарного расчёта, не утверждённый тариф."
   - "Перед публикацией проверить актуальное законодательство о рекламе в Telegram."
   - "Исторические даты и детали обсуждений монетизации отдельно не подтверждены."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — мой Telegram-бот для ведения личного бюджета, а «Код и кошелёк» — блог о его разработке и связанных экспериментах.
+
+image_prompt: |-
+  A solo developer at a fork between a small budgeting product workshop and a publishing studio, both connected by a shared workbench; a distant regulatory road sign suggests uncertainty. Conceptual editorial illustration, no text or revenue figures.

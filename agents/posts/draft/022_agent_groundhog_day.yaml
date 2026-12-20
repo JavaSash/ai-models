@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -31,3 +31,11 @@ sources:
   - "https://github.com/JavaSash/ai-models/commit/9eff5060029bb11d0c119bd9fbf3ae659f35633f"
 review_notes:
   - "Гипотеза об обучающих данных не проверена; эффективность новых подходов ещё не измерена."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В ai-models я описываю роли и ограничения агентов, которые помогают мне разрабатывать Wimme — бот для личного бюджета.
+
+image_prompt: |-
+  A weary developer explaining a blueprint to a robotic parrot perched beside a rake and a looping calendar. Humorous editorial illustration, expressive but not caricatured, no lettering.

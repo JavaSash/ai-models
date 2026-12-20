@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -25,3 +25,11 @@ content: |-
   Хочу уложиться в обычную подписку ChatGPT Plus, без дополнительных расходов на API.
   
   Пока никакой автоматической оркестрации. Сначала нужно научить каждого сотрудника нормально выполнять свою работу, а потом уже устраивать корпоратив.
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Разрабатываю Wimme — собственный бот для ведения бюджета, который стал площадкой для экспериментов с автоматизацией разработки.
+
+image_prompt: |-
+  A small virtual software office with six distinct robot colleagues performing analysis, architecture, coding, review, arbitration and testing, and one human coordinator. Playful ensemble editorial illustration, no labels.

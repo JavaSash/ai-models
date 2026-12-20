@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -21,3 +21,11 @@ sources:
   - "Диалог о Непобедимом солнце, 09.03.2026"
   - "Диалог об Ампире V и Бэтмане Аполло, 24.04.2026"
   - "Диалог о Любви к трём Цукербринам, 09.09.2026"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В этом блоге я исследую ИИ не только как рабочий инструмент, но и как собеседника.
+
+image_prompt: |-
+  A reader in a cozy library debating with an abstract luminous AI presence across a table, open novels and symbolic sun and birds in the background. Thoughtful surreal editorial art, no readable text.

@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -24,3 +24,11 @@ content: |-
   Интересно, насколько доступнее становится самостоятельное изучение самых разных предметных областей с появлением языковых моделей.
 review_notes:
   - "Перед публикацией подтвердить детали обсуждения ремонта по исходным чатам."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Обычно в этом блоге рассказываю про разработку ПО и ИИ, но инженерный подход пригодился мне и за пределами работы.
+
+image_prompt: |-
+  A homeowner comparing floor material samples and a straightedge with a laptop open beside a contractor in an unfinished apartment. Realistic editorial scene, no logos or readable text.

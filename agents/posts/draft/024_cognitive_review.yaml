@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -39,3 +39,11 @@ hashtags:
 sources:
   - "Обсуждение архитектурного ревью Wimme и когнитивной эффективности от 14.12.2026"
   - "https://github.com/JavaSash/ai-models/commit/cbed87ebd30f028f827caa97084280dde72691e2"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В моём агентном процессе архитектурные решения и ТЗ проходят ручное согласование до реализации.
+
+image_prompt: |-
+  A reviewer dwarfed by an enormous accordion-fold specification, reaching toward an approval button while a compact diagram sits unnoticed nearby. Satirical editorial illustration, no readable text.

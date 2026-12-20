@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -21,3 +21,11 @@ content: |-
 sources:
   - "https://habr.com/ru/articles/1031128/"
   - "Диалог Codex по пагинации и карточкам транзакций, 11–12.12.2026"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — мой бот для ведения бюджета, который я постепенно развиваю от первого прототипа до более удобного продукта.
+
+image_prompt: |-
+  A developer and a robot stepping on the same garden rake at two different points along a winding software flowchart path. Light self-irony, landscape editorial illustration, no lettering.

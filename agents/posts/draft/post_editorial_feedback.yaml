@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -29,3 +29,11 @@ sources:
   - "https://www.youtube.com/watch?v=Y2q5E4qdtiM&t=1438s"
 review_notes:
   - "Источник идеи указан автором; содержание фрагмента подкаста не проверялось."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Для «Кода и кошелька» я уже подготовил отдельную SMM-роль в репозитории ai-models, чтобы сохранять авторский стиль публикаций.
+
+image_prompt: |-
+  A human editor marking up a draft with a red pencil while an AI assistant compares the draft and final sheets side by side, with a shelf of reference posts behind them. Warm editorial art, no readable text.

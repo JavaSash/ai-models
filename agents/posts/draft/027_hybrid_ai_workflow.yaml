@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: L
@@ -29,3 +29,11 @@ sources:
   - "Личный опыт автора и результаты локальных сравнительных замеров, декабрь 2026"
 review_notes:
   - "Перед публикацией согласовать раскрытие обезличенных рабочих метрик; эффект на PROD не измерен."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В предыдущем техническом кейсе я разбирал таймауты и производительность запросов ClickHouse; здесь интересен сам процесс работы.
+
+image_prompt: |-
+  A human engineer coordinating two distinct AI workstations, one with abstract hypotheses and diagrams, the other with code and test tools, with a review gate between them. Clean editorial illustration, no real interfaces or data.

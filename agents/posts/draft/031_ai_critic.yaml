@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: L
@@ -48,3 +48,11 @@ review_notes:
   - "Перед публикацией сверить актуальное законодательство и размеры штрафов по первичным источникам; в рамках подготовки поста повторная юридическая проверка не проводилась."
   - "Сокращение спроса — прогноз, а не измеренный результат."
   - "Подтвердить авторскую позицию по приостановке платного продвижения: это предложенная стратегия, а не принятое решение."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В ai-models я собираю инструкции для разных ИИ-ролей, которые помогают мне проверять и реализовывать идеи.
+
+image_prompt: |-
+  A developer pitching a prototype to a panel of agreeable rubber stamps while one independent AI critic examines it with a magnifying glass and a balance scale. Witty editorial illustration, no lettering or legal claims.

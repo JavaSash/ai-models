@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -23,3 +23,11 @@ content: |-
 sources:
   - "Личные диалоги с ChatGPT о выборе автомобиля, июнь — июль 2026"
   - "Личные диалоги о Kia KX1, страховании и оборудовании, сентябрь — октябрь 2026"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В программировании привык начинать с требований и сравнения альтернатив; этот подход пригодился и при выборе автомобиля.
+
+image_prompt: |-
+  A compact crossover in a snowy parking lot beside a developer holding a checklist, with a snowboard and folded stroller visible in the cargo area. Warm realistic editorial illustration, no logos or fake interface.

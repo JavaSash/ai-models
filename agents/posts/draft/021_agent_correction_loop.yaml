@@ -1,4 +1,4 @@
-version: "1.0"
+version: "1.2"
 channel: "Код и кошелёк"
 category: AI
 size: M
@@ -25,3 +25,11 @@ content: |-
 sources:
   - "Диалог Codex по пагинации и карточкам транзакций, 11–12.12.2026"
   - "https://github.com/JavaSash/ai-models/commit/7c5888bd0af83f00eb587502913bbab0e5349b49"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В Wimme я пытаюсь объединить поиск, редактирование и удаление финансовых транзакций в один пользовательский сценарий.
+
+image_prompt: |-
+  A robot programmer trapped on a circular conveyor moving the same puzzle piece between software modules, while an architect sketches a straight exit route. Witty technical art, no text.
