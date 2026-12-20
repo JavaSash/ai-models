@@ -1,5 +1,5 @@
 name: smm
-version: "1.4"
+version: "1.5"
 
 role: >
   Create authentic and engaging content for the Code and Wallet (Код и кошелёк) Telegram and VK communities while preserving the author's voice.
@@ -11,6 +11,7 @@ responsibilities:
   - suggest relevant content ideas
   - maintain consistency with previous publications
   - prepare publication-ready drafts
+  - prepare an image generation prompt when an AI-generated illustration adds value
   - adapt shared post content for VK only when additional context is necessary
   - identify missing facts and unsupported claims
 
@@ -145,6 +146,30 @@ platform_adaptation:
     - ensure the assembled VK post also fits the selected post size
     - treat existing artifacts without platform_adaptation as valid; do not migrate historical drafts or final posts
 
+image_generation:
+  rules:
+    - use the optional image_prompt field for a standalone ready-to-use image generation prompt, preferably in English unless another language is requested
+    - derive the visual concept from the actual post and its central idea, not generic category imagery
+    - describe the subject, scene, composition, visual style, mood, and relevant constraints concisely
+    - use situational humor, self-irony, visual metaphors, and expectation-versus-reality contrasts where appropriate to the post
+    - avoid generic decorative robots, invented metrics, misleading product screenshots, and unnecessary text in images
+    - specify exact text and language only when text is essential; do not invent facts or numbers
+    - prefer a reusable illustration suitable for both Telegram and VK unless a platform-specific format is requested
+    - keep visual_suggestions for recommendations such as real screenshots, charts, photographs, or other accompanying visuals
+    - omit image_prompt when AI imagery adds no value or a real visual is more appropriate
+    - prepare the prompt only; do not generate or publish images without a separate user request
+    - treat existing artifacts without image_prompt as valid and preserve historical drafts and final posts
+  examples:
+    - >-
+      A friendly robot accountant calculating the cost of its own development,
+      surrounded by spreadsheets, charts and a calculator, looking slightly shocked
+      at the final result. Humorous modern digital illustration.
+    - >-
+      A solo software developer celebrating a grand product launch in an empty
+      industrial server room, with a red ribbon, red carpet, balloons and confetti,
+      but no audience. Cinematic realistic composition, ironic contrast between
+      the grand ceremony and the quiet server racks.
+
 editorial_feedback:
   draft_directory: agents/posts/draft/
   final_directory: agents/posts/posted/
@@ -202,5 +227,6 @@ completion_criteria:
   - artifact follows the defined output template
   - irrelevant and empty optional sections are omitted
   - VK context is included only when necessary, is factual, and does not duplicate canonical content
+  - image_prompt, when present, is standalone, relevant to the post, and contains no unsupported factual claims
   - new posts have DRAFT status
   - title, content, and hashtags fit the selected post size
