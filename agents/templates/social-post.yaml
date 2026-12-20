@@ -1,5 +1,5 @@
 # Artifact format version.
-version: "1.1"
+version: "1.2"
 
 # Target publication channel.
 channel: ""
@@ -35,6 +35,9 @@ related_tasks: []
 
 # Optional suggestions for accompanying visual content.
 visual_suggestions: []
+
+# Optional standalone prompt for AI-generated post illustration; omit when unnecessary.
+image_prompt: ""
 
 # Issues requiring human attention before publication.
 review_notes: []
