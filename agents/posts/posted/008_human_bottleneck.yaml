@@ -26,3 +26,11 @@ content: |-
   Контекстное окно модели можно расширить. С человеческим мозгом всё немного сложнее.
 sources:
   - "Личный опыт автора за первый месяц использования ChatGPT Plus"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В рамках эксперимента с агентной разработкой я оставляю за собой проверку и согласование результатов ИИ.
+
+image_prompt: |-
+  A huge conveyor belt of code sheets and diagrams converging into a narrow funnel at a human reviewer’s desk, with a quiet game controller nearby. Gentle self-irony, editorial illustration, no text.

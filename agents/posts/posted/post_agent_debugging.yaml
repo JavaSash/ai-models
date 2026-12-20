@@ -31,3 +31,11 @@ related_tasks:
   - "task_trx_builder.yaml"
 review_notes:
   - "Пары draft/posted при подготовке не сверялись."
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Wimme — мой бот для учёта личного бюджета, на котором я проверяю инструкции виртуального отдела разработки.
+
+image_prompt: |-
+  A developer debugging two small robots at a workbench, one prematurely writing test cards while the other forgets to place a file in a repository drawer. Humorous editorial art, no text.

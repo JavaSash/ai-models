@@ -32,3 +32,11 @@ content: |-
   Кстати, черновик этого поста - результат работы того самого SMM-агента. В итоговой редакции переписал сам процентов 60 текста, но пока слишком мало данных для выводов.
   
   ИИ пишет про создание ИИ, который пишет про ИИ. То ли пелевинские смысловые фракталы, то ли симулякры Бодрийяра.
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      «Код и кошелёк» — мой авторский блог о разработке собственного продукта, ИИ и личных финансах.
+
+image_prompt: |-
+  A playful recursive editorial scene: a robot writer at a desk drafts a story about a smaller robot writer, while a human editor reviews the result. Subtle literary absurdity, landscape composition, no readable text.

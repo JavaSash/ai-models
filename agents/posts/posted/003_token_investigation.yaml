@@ -34,3 +34,11 @@ content: |-
   В общем, гипотеза о росте использования токенов за счет доп инструкций на входе не подтверждается. Хорошо, что не начал сразу фиксить это, а решил проверить это.
 sources:
   - "Анализ архивов логов Codex за ноябрь и начало декабря 2026 (11.zip, 12.zip)"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      После неожиданно большого расхода ресурсов при разработке Wimme захотел понять, что именно учитывают счётчики Codex.
+
+image_prompt: |-
+  A detective-style developer examining layers of translucent log files under a desk lamp, with repeated blocks looping through a cache and a separate inspection station. Clean technical illustration, no invented metrics or labels.

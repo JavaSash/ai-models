@@ -23,3 +23,11 @@ content: |-
   Под это дело завёл отдельный репозиторий ai-models (https://github.com/JavaSash/ai-models). Там буду хранить инструкции для агентов, шаблоны их выходных артефактов и в будущем — сценарии взаимодействия между ними.
 
   Состояние TO BE - это автоматическая оркестрация. Но пока нужно отладить каждый шаг пайплайна по-отдельности в ручном режиме.
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      Разрабатываю Wimme — собственный бот для ведения бюджета, который стал площадкой для экспериментов с автоматизацией разработки.
+
+image_prompt: |-
+  A small virtual software office with six distinct robot colleagues performing analysis, architecture, coding, review, arbitration and testing, and one human coordinator. Playful ensemble editorial illustration, no labels.

@@ -22,3 +22,11 @@ content: |-
   Причём интересен уже не только конечный продукт, который я создаю с помощью ИИ, но и сам процесс создания инструментария для его разработки.
 sources:
   - "Личный опыт автора за первый месяц использования ChatGPT Plus"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В своих pet-проектах я пробую не только готовые ИИ-инструменты, но и собственные инструкции для них.
+
+image_prompt: |-
+  A curious developer in a maker workshop building a modular tool that in turn helps build a miniature software product. Warm light, playful sense of discovery, no text.

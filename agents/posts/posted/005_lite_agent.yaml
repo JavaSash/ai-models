@@ -14,3 +14,11 @@ content: |-
   В целом можно обойтись и инструкциями агента от производителя, но мне больше нравится понимать границы агента, а не работать с black box.
 sources:
   - "https://github.com/JavaSash/ai-models/blob/main/agents/roles/lite.yaml"
+
+platform_adaptation:
+  vk:
+    context_intro: |-
+      В моём экспериментальном ИИ-отделе разные роли получают разные наборы инструкций в зависимости от задачи.
+
+image_prompt: |-
+  A tiny maintenance robot tightening one loose screw on a document stand while an enormous unused construction crane towers behind it. Minimal witty illustration, no readable text.
