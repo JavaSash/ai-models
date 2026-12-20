@@ -1,5 +1,5 @@
 # Artifact format version.
-version: "1.0"
+version: "1.1"
 
 # Target publication channel.
 channel: ""
@@ -18,6 +18,11 @@ title: ""
 
 # Publication-ready post content.
 content: ""
+
+# Optional platform-specific context; omit the entire block if unnecessary.
+platform_adaptation:
+  vk:
+    context_intro: ""
 
 # Relevant publication hashtags.
 hashtags: []
