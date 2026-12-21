@@ -1,0 +1,43 @@
+version: "1.0"
+topic: ""
+# INTERVIEW | EXAM | TRAINING
+mode: ""
+target_level: null
+sources: []
+session:
+  started_at: null
+  ended_at: null
+  duration_limit_minutes: null
+  elapsed_minutes: null
+  question_limit: null
+  questions_asked: 0
+  timing_verified: false
+  completion_reason: ""
+rubric:
+  criteria: []
+  scoring_method: ""
+  weights: {}
+result:
+  summary: ""
+  demonstrated_level: null
+  score: null
+  maximum_score: null
+  scoring_exclusions: []
+  assessed_topics: []
+  unassessed_topics: []
+  strengths: []
+  gaps: []
+  limitations: []
+# Include only evidence needed to support conclusions.
+evidence:
+  - topic: ""
+    question_summary: ""
+    answer_summary: ""
+    # CORRECT | PARTIAL | INCORRECT | SKIPPED | NOT_ASSESSED
+    status: ""
+    assisted: false
+    late: false
+    rationale: ""
+recommendations: []
+previous_assessment_reference: null
+progress_comparison: null

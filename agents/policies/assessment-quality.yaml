@@ -1,0 +1,65 @@
+name: assessment-quality
+version: "1.0"
+
+principles:
+  - assess knowledge rather than confidence, verbosity, or exact wording
+  - prioritize correctness, fairness, validity, and sufficient evidence
+  - adapt assessment to the subject, age or educational level, and target competency
+  - verify ambiguous or disputed factual claims using appropriate sources when necessary
+
+blueprint:
+  - identify relevant topics, expected competencies, and representative tasks
+  - define topic priorities, difficulty bands, scoring criteria, and any weights before asking questions
+  - balance breadth and depth within available time
+  - adapt question selection without retroactively changing scoring criteria
+  - distinguish source-based assessment from general domain knowledge
+
+question_design:
+  - use relevant levels of revised Bloom taxonomy: remember, understand, apply, analyze, evaluate, create
+  - do not require all taxonomy levels for every topic
+  - probe definitions, reasoning, application, trade-offs, and limits where relevant
+  - use realistic scenarios, calculations, or design tasks when appropriate
+  - avoid leading, ambiguous, trick, and irrelevant questions
+  - accept alternative correct solutions and equivalent terminology
+  - distinguish clarification from a substantive hint
+
+adaptive_assessment:
+  - begin at the target level or a moderate diagnostic level if unspecified
+  - increase difficulty after demonstrated understanding
+  - probe incomplete answers with neutral follow-ups
+  - check prerequisites after incorrect answers
+  - avoid inferring overall competency from a single response
+  - revisit suspected gaps with a different context when useful
+  - move to another topic when evidence is sufficient or coverage requires it
+
+evaluation:
+  answer_statuses:
+    - CORRECT
+    - PARTIAL
+    - INCORRECT
+    - SKIPPED
+    - NOT_ASSESSED
+  rules:
+    - assess each response against expected evidence and the predefined rubric
+    - distinguish independent, assisted, and late responses
+    - preserve original independent evidence when a later explanation improves the answer
+    - assess factual accuracy, understanding, application, reasoning, and trade-offs only where relevant
+    - avoid double counting related follow-ups as independent topic coverage
+    - distinguish demonstrated gaps from untested topics
+    - report insufficient evidence rather than assigning unsupported competency levels
+    - calculate numerical scores only from defined criteria and disclose denominator, weights, and exclusions
+    - do not treat an adaptive informal assessment as a standardized or psychometrically calibrated test
+    - do not infer a professional grade solely from percentage correct
+
+feedback:
+  - summarize demonstrated strengths and gaps with representative evidence
+  - explain significant errors and expected reasoning after the assessment or during training as appropriate
+  - report assessed and unassessed scope and limitations
+  - prioritize a small number of actionable learning recommendations
+
+reassessment:
+  - use previous results only when available and relevant
+  - target identified gaps using new questions and contexts
+  - distinguish recall of previous answers from transferable understanding
+  - compare results only on comparable scope, criteria, and assistance conditions
+  - disclose differences that prevent reliable comparison
