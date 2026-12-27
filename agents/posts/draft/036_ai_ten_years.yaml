@@ -1,0 +1,30 @@
+version: "1.2"
+channel: "Код и кошелёк"
+category: "AI"
+size: "M"
+status: "DRAFT"
+title: "🤖 Десять лет спустя, или как изменились возможности одного человека"
+content: |-
+  Около десяти лет назад, когда занимался своим проектом «Рестократия», самостоятельно разрабатывал фирменный стиль сообщества в Canva. За разработку логотипа отдельно платил дизайнеру.
+  
+  Подбор цветов, шрифтов, оформление сообщества, подготовка графических материалов — всё это занимало немало времени.
+  
+  Сегодня, за один неполный день, при подготовке сообщества «Код и кошелёк» в ВК я успел:
+  
+  🔹 Перенести все посты из Telegram.
+  🔹 Проработать фирменный стиль и оформление рубрик.
+  🔹 Подготовить сообщество к приёму подписчиков: оформить меню, статьи и наполнить его контентом.
+  🔹 Бонусом — навайбкодить собственное приложение для автоматизации оформления обложек будущих постов.
+  
+  Причём создание собственного графического инструмента десять лет назад я бы даже не рассматривал в рамках такой задачи. Трудозатраты были бы несопоставимы с пользой.
+  
+  И вот это, пожалуй, один из самых интересных для меня эффектов развития ИИ.
+  
+  Он не просто ускоряет выполнение привычных задач, но и делает экономически целесообразными решения, которые раньше не имело смысла реализовывать.
+  
+  А высвободившееся время можно потратить на развитие самого проекта.
+  
+  #Кик_ИИ
+hashtags:
+  - "#Кик_ИИ"
+image_prompt: "A cinematic split-screen illustration of the same solo entrepreneur ten years apart. On the left, a 2016 workspace with an older laptop, graphic design software, printed logo sketches, color samples and handwritten notes. On the right, a modern workspace with AI-assisted design, coordinated social media covers and a custom web application. Warm nostalgic tones on the left, cool modern tones on the right. Subtle situational humor, realistic editorial photography, horizontal 16:9 composition, no captions or logos."
