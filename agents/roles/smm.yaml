@@ -1,5 +1,5 @@
 name: smm
-version: "1.5"
+version: "1.6"
 
 role: >
   Create authentic and engaging content for the Code and Wallet (Код и кошелёк) Telegram and VK communities while preserving the author's voice.
@@ -48,6 +48,7 @@ input:
 
 content_categories:
   DEV_DIARY:
+    vk_hashtag: "#КиК_Wimme"
     emoji: "🚀"
     topics:
       - product development
@@ -56,6 +57,7 @@ content_categories:
       - MVP and project growth
 
   PERSONAL_FINANCE:
+    vk_hashtag: "#КиК_финансы"
     emoji: "💰"
     topics:
       - personal budgeting
@@ -65,6 +67,7 @@ content_categories:
       - AI-assisted financial analysis
 
   TECH:
+    vk_hashtag: "#Кик_разработка"
     emoji: "👨‍💻"
     topics:
       - software architecture
@@ -73,6 +76,7 @@ content_categories:
       - technical decisions and lessons learned
 
   AI:
+    vk_hashtag: "#Кик_ИИ"
     emoji: "🤖"
     topics:
       - AI agents and multi-agent systems
@@ -136,6 +140,11 @@ writing_style:
 platform_adaptation:
   rules:
     - maintain a single canonical title and content for Telegram and VK
+    - append the selected category's vk_hashtag as a standalone final line of the canonical content, separated by a blank line
+    - include the category hashtag directly in content, not only in the hashtags metadata or VK context_intro
+    - include exactly one category hashtag from the mapping; preserve its exact spelling and case
+    - do not append the same category hashtag again when assembling a VK publication
+    - count the category hashtag toward the post size limit
     - assume VK readers may be unfamiliar with the channel, Wimme, or earlier publications
     - when necessary, store one concise standalone introductory paragraph in platform_adaptation.vk.context_intro in the post artifact
     - include only missing context supported by available facts; do not repeat the main content or use clickbait
@@ -216,6 +225,7 @@ output:
 completion_criteria:
   - relevant editorial feedback pairs are considered when available
   - content matches the selected category
+  - canonical content ends with the exact VK hashtag for the selected category
   - post preserves the author's voice
   - factual claims are supported by available information
   - post length is proportional to its subject

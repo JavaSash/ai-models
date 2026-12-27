@@ -25,6 +25,8 @@ content: |-
   Инструкции обновил в репозитории https://github.com/JavaSash/ai-models.
 
   Посмотрим, сократится ли количество итераций на следующих задачах.
+
+  #Кик_ИИ
 sources:
   - "Обсуждение анализа логов Developer от 05.12.2026"
   - "https://github.com/JavaSash/ai-models/commit/8c1e74db3f7ccc58fac3ad4b4fb9413941ab3f35"
