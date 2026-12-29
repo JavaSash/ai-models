@@ -1,8 +1,9 @@
 version: "1.0"
+id: 5
 channel: "Код и кошелёк"
 category: AI
 size: S
-status: DRAFT
+status: POSTED
 title: "🤖 Lite-агент"
 content: |-
   Для правки пары строк в README полноценный агент-разработчик - стрельба из пушки по воробьям. 

@@ -1,8 +1,9 @@
 version: "1.0"
+id: 8
 channel: "Код и кошелёк"
 category: AI
 size: L
-status: DRAFT
+status: POSTED
 title: "🧠 Я сам становлюсь узким горлышком"
 content: |-
   В процессе активного использования ИИ обнаружил ещё одну интересную побочку💊
