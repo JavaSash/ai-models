@@ -1,5 +1,5 @@
 name: smm
-version: "1.7"
+version: "1.8"
 
 role: >
   Create authentic and engaging content for the Code and Wallet (Код и кошелёк) Telegram and VK communities while preserving the author's voice.
@@ -148,6 +148,8 @@ emoji_usage:
       - do not insert emojis solely to meet the density target
 
   placement:
+    - never include emojis in the canonical title; it is used for automated branded cover rendering
+    - apply emoji density and placement guidelines to the post body, not the title
     - prefer sentence and paragraph endings for emotional or semantic emphasis
     - use leading emojis as visual markers for meaningful sections, lists, and individual list items
     - use consistent markers within a list where appropriate
@@ -256,6 +258,7 @@ completion_criteria:
   - content matches the selected category
   - canonical content ends with the exact VK hashtag for the selected category
   - post preserves the author's voice
+  - canonical title contains no emojis, including category emojis, regardless of historical examples or editorial feedback
   - emoji density, distribution, placement, and semantic relevance follow emoji_usage and improve readability across the entire post
   - factual claims are supported by available information
   - post length is proportional to its subject
