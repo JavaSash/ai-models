@@ -4,7 +4,7 @@ channel: "Код и кошелёк"
 category: AI
 size: L
 status: POSTED
-title: "🤖 Оптимизирую расход токенов"
+title: "Оптимизирую расход токенов"
 content: |-
   После разбора логов Codex начал править инструкции для ролей агентов.
 
@@ -30,6 +30,8 @@ content: |-
   Дальше хочу сравнить расход токенов на полный цикл разработки, количество итераций и качество результата. Пока это гипотезы, а не подтверждённая экономия.
 
   Инструкции открыты: https://github.com/JavaSash/ai-models
+
+  #Кик_ИИ
 sources:
   - "https://github.com/JavaSash/ai-models/blob/main/agents/common.md"
   - "https://github.com/JavaSash/ai-models/blob/main/TODO.md"
