@@ -1,0 +1,42 @@
+name: Trigger SMM publisher
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'agents/posts/posted/*.yaml'
+permissions:
+  contents: read
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Detect added publication artifacts
+        id: detect
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$BEFORE" =~ ^0+$ ]]; then
+            BEFORE=$(git hash-object -t tree -w /dev/null)
+          fi
+          git diff --name-only --diff-filter=A --no-renames -z "$BEFORE" "$AFTER" -- agents/posts/posted/ > "$RUNNER_TEMP/added-posts"
+          added=false
+          while IFS= read -r -d '' path; do
+            if [[ "$path" =~ ^agents/posts/posted/[^/]+\.yaml$ ]]; then
+              printf 'Added: %s\n' "$path"
+              added=true
+            fi
+          done < "$RUNNER_TEMP/added-posts"
+          echo "added=$added" >> "$GITHUB_OUTPUT"
+      - name: Dispatch publisher
+        if: steps.detect.outputs.added == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.SMM_DISPATCH_TOKEN }}
+        run: gh workflow run smm-dry-run.yml --repo JavaSash/smm-publisher --ref main
