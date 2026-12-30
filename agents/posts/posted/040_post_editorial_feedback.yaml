@@ -1,9 +1,10 @@
 version: "1.0"
+id: 40
 channel: "Код и кошелёк"
 category: AI
 size: M
 status: POSTED
-title: "🤖 Как я «дообучаю» своего SMM-агента"
+title: "Как я «дообучаю» своего SMM-агента"
 content: |-
   Недавно смотрел подкаст Марины Могилко с Адамом Моссери (https://www.youtube.com/watch?v=Y2q5E4qdtiM) (главой запрещённой в РФ соцсети), откуда позаимствовал идею для нового эксперимента со своим SMM-агентом📝
   
@@ -24,6 +25,7 @@ content: |-
   
   Посмотрим, будет ли со временем сокращаться объём моей редактуры🖋. Пока это ещё один эксперимент.
 
+  #Кик_ИИ
 sources:
   - "https://github.com/JavaSash/ai-models/blob/main/agents/roles/smm.yaml"
   - "https://www.youtube.com/watch?v=Y2q5E4qdtiM&t=1438s"
